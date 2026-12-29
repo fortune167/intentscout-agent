@@ -1,0 +1,14 @@
+[project]
+name = "intentscout-ai"
+version = "1.0.0"
+description = "Public intent discovery and human-reviewed outreach CRM"
+requires-python = ">=3.11"
+dependencies = ["streamlit>=1.38,<2", "pydantic>=2.7,<3", "httpx>=0.27,<1"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 120
+target-version = "py311"
