@@ -1,25 +1,25 @@
 [
   {
-    "id": "lead_27bcb8525a7c32a0",
+    "id": "lead_488904ca9a067aaf",
     "name": "there",
     "handle": "",
-    "headline": "What are some good websites to find software? (Preferably open ... - Reddit",
+    "headline": "Does anyone recommend Hubspot as main marketing tool stack?",
     "platform": "Web",
-    "profile_url": "//duckduckgo.com/l/?uddg=https%3A%2F%2Fwww.reddit.com%2Fr%2Fsoftware%2Fcomments%2Fiejy35%2Fwhat_are_some_good_websites_to_find_software%2F&amp;rut=11aad09d45e66d6c4101c48dce36d9eab3db3e082892c51e74b70b67c92c912f",
-    "snippet": "Free  alternative to   Software  X Open source  alternative to   Software  Y Or just find some new cool  software  trending",
+    "profile_url": "//duckduckgo.com/l/?uddg=https%3A%2F%2Fwww.reddit.com%2Fr%2Fdigital_marketing%2Fcomments%2F164q4eb%2Fdoes_anyone_recommend_hubspot_as_main_marketing%2F&amp;rut=cc5148e7d7dc22285beeb4f1372c69d534016ba6a88fca89d28286df760b367f",
+    "snippet": "I need to create a website, SEO optimization, blog, email  marketing , Google Ads, etc Digital  marketing   Marketing   Marketing  Business Business, Economics, and Finance comments sorted by Best Top New Controversial Q&A Add a Comment ChadLaneFour • Additional comment actions",
     "intent_signals": [
-      "alternative to"
+      "anyone recommend"
     ],
     "competitor_complaint": false,
-    "product_id": "prod_5b08ea9b17",
-    "lead_magnet_id": "prod_d5bfbfe218",
+    "product_id": "prod_ffc28f28d8",
+    "lead_magnet_id": "prod_c6dcc06055",
     "warmth_score": 49,
     "intent_reasons": [
-      "Buying intent: alternative to"
+      "Buying intent: anyone recommend"
     ],
-    "connection_note": "Hi there, I saw your post about Free alternative to Software X Open source alternative to Software Y Or. That topic caught my eye. Glad to connect.",
-    "post_accept_dm": "Thanks for connecting. Your post about Free alternative to Software X Open source alternative to Software Y Or stood out. I have a short resource, 10-Minute Warm Intent Checklist, that may help: https://example.com/warm-intent-checklist. Would that be useful?",
-    "casual_peer_dm": "Your point about Free alternative to Software X Open source alternative to Software Y Or resonated. What have you tried so far?",
+    "connection_note": "Hi there, I saw your post about I need to create a website, SEO optimization, blog, email marketing. That topic caught my eye. Glad to connect.",
+    "post_accept_dm": "Thanks for connecting. Your post about I need to create a website, SEO optimization, blog, email marketing stood out. I have a short resource, 10-Minute Warm Intent Checklist, that may help: https://example.com/warm-intent-checklist. Would that be useful?",
+    "casual_peer_dm": "Your point about I need to create a website, SEO optimization, blog, email marketing resonated. What have you tried so far?",
     "followup_dm": "Quick bump in case this got buried. Would the resource be useful, or is this not a priority right now?",
     "status": "New",
     "batch_slot": "Morning",
@@ -27,59 +27,29 @@
     "contacted_at": null,
     "next_followup_at": null,
     "icp_id": "default",
-    "created_at": "2027-01-01T23:19:59.897402"
+    "created_at": "2027-01-02T13:10:37.668014"
   },
   {
-    "id": "lead_6650844d3ebcc870",
+    "id": "lead_88c910cc9028e63d",
     "name": "there",
     "handle": "",
-    "headline": "A curated list of mostly free and open source alternatives to ... - Reddit",
+    "headline": "Can anyone recommend a good content marketing service?",
     "platform": "Web",
-    "profile_url": "//duckduckgo.com/l/?uddg=https%3A%2F%2Fwww.reddit.com%2Fr%2Fopensource%2Fcomments%2Fgxac4h%2Fa_curated_list_of_mostly_free_and_open_source%2F&amp;rut=fac32f46d813e3bac544fec11acdbe2a162b8e7ca1d8b23162132cc8446b9cfa",
-    "snippet": "LibreOffice:  alternative to  Microsoft office and Google Docs - an office suite that even offers some features that proprietary  software  doesn't, such as pdf document editing and a program specifically designed to write complex math equations.",
+    "profile_url": "//duckduckgo.com/l/?uddg=https%3A%2F%2Fwww.reddit.com%2Fr%2FSEO%2Fcomments%2Fj7w2ys%2Fcan_anyone_recommend_a_good_content_marketing%2F&amp;rut=babac50478b3fcd3bebe81d594c5baa705f081b7a87ac25cbf5081314a643303",
+    "snippet": "Can  anyone recommend  a good content  marketing  service? When I say content  marketing  I'm obviously meaning, a business creates a great bit of content and then another business is paid to manually outreach to other business/blog that would be interested in this content with the aim of building backlinks and brand awareness.",
     "intent_signals": [
-      "alternative to"
+      "anyone recommend"
     ],
     "competitor_complaint": false,
-    "product_id": "prod_5b08ea9b17",
-    "lead_magnet_id": "prod_d5bfbfe218",
+    "product_id": "prod_ffc28f28d8",
+    "lead_magnet_id": "prod_c6dcc06055",
     "warmth_score": 49,
     "intent_reasons": [
-      "Buying intent: alternative to"
+      "Buying intent: anyone recommend"
     ],
-    "connection_note": "Hi there, I saw your post about LibreOffice: alternative to Microsoft office and Google Docs - an office suite. That topic caught my eye. Glad to connect.",
-    "post_accept_dm": "Thanks for connecting. Your post about LibreOffice: alternative to Microsoft office and Google Docs - an office suite stood out. I have a short resource, 10-Minute Warm Intent Checklist, that may help: https://example.com/warm-intent-checklist. Would that be useful?",
-    "casual_peer_dm": "Your point about LibreOffice: alternative to Microsoft office and Google Docs - an office suite resonated. What have you tried so far?",
-    "followup_dm": "Quick bump in case this got buried. Would the resource be useful, or is this not a priority right now?",
-    "status": "New",
-    "batch_slot": "Afternoon",
-    "connected_at": null,
-    "contacted_at": null,
-    "next_followup_at": null,
-    "icp_id": "default",
-    "created_at": "2027-01-01T23:19:59.902519"
-  },
-  {
-    "id": "lead_41511ed79ca83de4",
-    "name": "there",
-    "handle": "",
-    "headline": "Free alternatives to paid software : r/coolguides - Reddit",
-    "platform": "Web",
-    "profile_url": "//duckduckgo.com/l/?uddg=https%3A%2F%2Fwww.reddit.com%2Fr%2Fcoolguides%2Fcomments%2Fpoc9mi%2Ffree_alternatives_to_paid_software%2F&amp;rut=904aad4594a077db04ac3c80cc4d56d9f56f2ae653c4f5cdeee119dbb6899bb8",
-    "snippet": "Krita is a great  alternative to  Photoshop if you're using it for digital art/drawing.",
-    "intent_signals": [
-      "alternative to"
-    ],
-    "competitor_complaint": false,
-    "product_id": "prod_5b08ea9b17",
-    "lead_magnet_id": "prod_d5bfbfe218",
-    "warmth_score": 49,
-    "intent_reasons": [
-      "Buying intent: alternative to"
-    ],
-    "connection_note": "Hi there, I saw your post about Krita is a great alternative to Photoshop if you're using it for. That topic caught my eye. Glad to connect.",
-    "post_accept_dm": "Thanks for connecting. Your post about Krita is a great alternative to Photoshop if you're using it for stood out. I have a short resource, 10-Minute Warm Intent Checklist, that may help: https://example.com/warm-intent-checklist. Would that be useful?",
-    "casual_peer_dm": "Your point about Krita is a great alternative to Photoshop if you're using it for resonated. What have you tried so far?",
+    "connection_note": "Hi there, I saw your post about Can anyone recommend a good content marketing service. That topic caught my eye. Glad to connect.",
+    "post_accept_dm": "Thanks for connecting. Your post about Can anyone recommend a good content marketing service stood out. I have a short resource, 10-Minute Warm Intent Checklist, that may help: https://example.com/warm-intent-checklist. Would that be useful?",
+    "casual_peer_dm": "Your point about Can anyone recommend a good content marketing service resonated. What have you tried so far?",
     "followup_dm": "Quick bump in case this got buried. Would the resource be useful, or is this not a priority right now?",
     "status": "New",
     "batch_slot": "Evening",
@@ -87,59 +57,29 @@
     "contacted_at": null,
     "next_followup_at": null,
     "icp_id": "default",
-    "created_at": "2027-01-01T23:19:59.906780"
+    "created_at": "2027-01-02T13:10:37.665232"
   },
   {
-    "id": "lead_6e3df9602b18886e",
+    "id": "lead_a4fb30999314a10d",
     "name": "there",
     "handle": "",
-    "headline": "A curated list of free and open source alternatives to proprietary ...",
+    "headline": "Is anyone currently shopping around for marketing automation ... - Reddit",
     "platform": "Web",
-    "profile_url": "//duckduckgo.com/l/?uddg=https%3A%2F%2Fwww.reddit.com%2Fr%2Fprivacy%2Fcomments%2Fgxzoll%2Fa_curated_list_of_free_and_open_source%2F&amp;rut=23a28c0164e8221fd55962980f74d794aa92ba870cb102ad3d748d0207a9e4a6",
-    "snippet": "Miscellaneous services Nextcloud  Alternative to  Google Drive/Dropbox — Nextcloud is a suite of client-server  software  for creating and using file hosting services. Nextcloud is free and open-source, which means that anyone is allowed to install and operate it on their own private server devices.",
+    "profile_url": "//duckduckgo.com/l/?uddg=https%3A%2F%2Fwww.reddit.com%2Fr%2Fmarketing%2Fcomments%2F1p73fh%2Fis_anyone_currently_shopping_around_for_marketing%2F&amp;rut=972e43bb7c0b25fffaea6f473f02d999e0ddd0c3cbf7dad7eb4971dcb233ed9d",
+    "snippet": "None of the plans seem to really work: we're a small B2B company with a lot of contacts. HubSpot's startup costs are astronomical, but Marketo looks too huge and too complicated for us. Note: We have 3 sales people, 1 customer relations person, and 1  marketing  person (me). Can  anyone recommend  good  marketing  automation that can grow with your ...",
     "intent_signals": [
-      "alternative to"
+      "anyone recommend"
     ],
     "competitor_complaint": false,
-    "product_id": "prod_5b08ea9b17",
-    "lead_magnet_id": "prod_d5bfbfe218",
+    "product_id": "prod_ffc28f28d8",
+    "lead_magnet_id": "prod_c6dcc06055",
     "warmth_score": 49,
     "intent_reasons": [
-      "Buying intent: alternative to"
+      "Buying intent: anyone recommend"
     ],
-    "connection_note": "Hi there, I saw your post about Miscellaneous services Nextcloud Alternative to Google Drive/Dropbox — Nextcloud is a suite. That topic caught my eye. Glad to connect.",
-    "post_accept_dm": "Thanks for connecting. Your post about Miscellaneous services Nextcloud Alternative to Google Drive/Dropbox — Nextcloud is a suite stood out. I have a short resource, 10-Minute Warm Intent Checklist, that may help: https://example.com/warm-intent-checklist. Would that be useful?",
-    "casual_peer_dm": "Your point about Miscellaneous services Nextcloud Alternative to Google Drive/Dropbox — Nextcloud resonated. What have you tried so far?",
-    "followup_dm": "Quick bump in case this got buried. Would the resource be useful, or is this not a priority right now?",
-    "status": "New",
-    "batch_slot": "Morning",
-    "connected_at": null,
-    "contacted_at": null,
-    "next_followup_at": null,
-    "icp_id": "default",
-    "created_at": "2027-01-01T23:19:59.912416"
-  },
-  {
-    "id": "lead_cf3c5cb80f8e896f",
-    "name": "there",
-    "handle": "",
-    "headline": "what software that's alternative to the microsoft office apps ... - Reddit",
-    "platform": "Web",
-    "profile_url": "//duckduckgo.com/l/?uddg=https%3A%2F%2Fwww.reddit.com%2Fr%2Fsoftware%2Fcomments%2Fpfm6rz%2Fwhat_software_thats_alternative_to_the_microsoft%2F&amp;rut=08f55aab276231594fd8c51ef3473fe2a7c716ca8810325c5b5c8f1a03862af6",
-    "snippet": "what  software  that's  alternative to  the microsoft office apps that's absolutely free?",
-    "intent_signals": [
-      "alternative to"
-    ],
-    "competitor_complaint": false,
-    "product_id": "prod_5b08ea9b17",
-    "lead_magnet_id": null,
-    "warmth_score": 49,
-    "intent_reasons": [
-      "Buying intent: alternative to"
-    ],
-    "connection_note": "Hi there, I saw your post about what software that's alternative to the microsoft office apps that's absolutely free. That topic caught my eye. Glad to connect.",
-    "post_accept_dm": "Thanks for connecting. Your post about what software that's alternative to the microsoft office apps that's absolutely free stood out. I have a short resource, IntentScout AI Warm Intent Engine, that may help: https://example.com/intentscout. Would that be useful?",
-    "casual_peer_dm": "Your point about what software that's alternative to the microsoft office apps that's absolutely resonated. What have you tried so far?",
+    "connection_note": "Hi there, I saw your post about Can anyone recommend good marketing automation that can grow with your. That topic caught my eye. Glad to connect.",
+    "post_accept_dm": "Thanks for connecting. Your post about Can anyone recommend good marketing automation that can grow with your stood out. I have a short resource, 10-Minute Warm Intent Checklist, that may help: https://example.com/warm-intent-checklist. Would that be useful?",
+    "casual_peer_dm": "Your point about Can anyone recommend good marketing automation that can grow with your resonated. What have you tried so far?",
     "followup_dm": "Quick bump in case this got buried. Would the resource be useful, or is this not a priority right now?",
     "status": "New",
     "batch_slot": "Afternoon",
@@ -147,21 +87,231 @@
     "contacted_at": null,
     "next_followup_at": null,
     "icp_id": "default",
-    "created_at": "2027-01-01T23:19:59.916204"
+    "created_at": "2027-01-02T13:10:37.662203"
   },
   {
-    "id": "lead_8723f11276cf9d18",
+    "id": "lead_b51910f8a1608d5e",
+    "name": "there",
+    "handle": "",
+    "headline": "Can anyone recommend me useful online marketing tools?",
+    "platform": "Web",
+    "profile_url": "//duckduckgo.com/l/?uddg=https%3A%2F%2Fwww.reddit.com%2Fr%2Fdigital_marketing%2Fcomments%2Fjrejur%2Fcan_anyone_recommend_me_useful_online_marketing%2F&amp;rut=824fc68c114ff07dc3ab77e9e636155901ddcd7b40a45d6e4f3b9cf043dd2153",
+    "snippet": "173K subscribers in the digital_marketing community. For digital  marketing  news, best practices, strategy, and learning.",
+    "intent_signals": [
+      "anyone recommend"
+    ],
+    "competitor_complaint": false,
+    "product_id": "prod_ffc28f28d8",
+    "lead_magnet_id": "prod_c6dcc06055",
+    "warmth_score": 49,
+    "intent_reasons": [
+      "Buying intent: anyone recommend"
+    ],
+    "connection_note": "Hi there, I saw your post about 173K subscribers in the digital_marketing community. That topic caught my eye. Glad to connect.",
+    "post_accept_dm": "Thanks for connecting. Your post about 173K subscribers in the digital_marketing community stood out. I have a short resource, 10-Minute Warm Intent Checklist, that may help: https://example.com/warm-intent-checklist. Would that be useful?",
+    "casual_peer_dm": "Your point about 173K subscribers in the digital_marketing community resonated. What have you tried so far?",
+    "followup_dm": "Quick bump in case this got buried. Would the resource be useful, or is this not a priority right now?",
+    "status": "New",
+    "batch_slot": "Morning",
+    "connected_at": null,
+    "contacted_at": null,
+    "next_followup_at": null,
+    "icp_id": "default",
+    "created_at": "2027-01-02T13:10:37.658937"
+  },
+  {
+    "id": "lead_f23c2a88955807dc",
+    "name": "there",
+    "handle": "",
+    "headline": "Can anyone recommend some good marketing documentaries ? have ... - Reddit",
+    "platform": "Web",
+    "profile_url": "//duckduckgo.com/l/?uddg=https%3A%2F%2Fwww.reddit.com%2Fr%2Fmarketing%2Fcomments%2Fiugl69%2Fcan_anyone_recommend_some_good_marketing%2F&amp;rut=d8c3587c5a17598c97be96224987ed0c50b0d81373e59daf6fbce614e14237a2",
+    "snippet": "For  marketing  communications + advertising industry professionals to discuss and ask questions related to  marketing  strategy, media planning, digital, social, search, campaigns, data science, email, user experience, content, copywriting, segmentation, attribution, data visualization, testing, optimization, and martech.",
+    "intent_signals": [
+      "anyone recommend"
+    ],
+    "competitor_complaint": false,
+    "product_id": "prod_ffc28f28d8",
+    "lead_magnet_id": "prod_c6dcc06055",
+    "warmth_score": 49,
+    "intent_reasons": [
+      "Buying intent: anyone recommend"
+    ],
+    "connection_note": "Hi there, I saw your post about marketing communications + advertising industry professionals to discuss and ask questions related. That topic caught my eye. Glad to connect.",
+    "post_accept_dm": "Thanks for connecting. Your post about marketing communications + advertising industry professionals to discuss and ask questions related stood out. I have a short resource, 10-Minute Warm Intent Checklist, that may help: https://example.com/warm-intent-checklist. Would that be useful?",
+    "casual_peer_dm": "Your point about marketing communications + advertising industry professionals to discuss and ask resonated. What have you tried so far?",
+    "followup_dm": "Quick bump in case this got buried. Would the resource be useful, or is this not a priority right now?",
+    "status": "New",
+    "batch_slot": "Evening",
+    "connected_at": null,
+    "contacted_at": null,
+    "next_followup_at": null,
+    "icp_id": "default",
+    "created_at": "2027-01-02T13:10:37.656678"
+  },
+  {
+    "id": "lead_97da83eabe8f556a",
+    "name": "there",
+    "handle": "",
+    "headline": "Can anyone recommend a marketing agency who specialise in ... - Reddit",
+    "platform": "Web",
+    "profile_url": "//duckduckgo.com/l/?uddg=https%3A%2F%2Fwww.reddit.com%2Fr%2FDigitalMarketing%2Fcomments%2F107050q%2Fcan_anyone_recommend_a_marketing_agency_who%2F&amp;rut=5a427f65d44916221ac409668c8f66de1ee3c6c6d07cde3f5b6224a60ce536a1",
+    "snippet": "Can  anyone recommend  a  marketing  agency who specialise in selling online courses? I have an online course doing between $5k-10kp/m, and would like to scale with professional help. Problem is, every man and his dog claim to be digital  marketing  experts for online courses, and most of them aren't (or if they do, they're far from industry-leading).",
+    "intent_signals": [
+      "anyone recommend"
+    ],
+    "competitor_complaint": false,
+    "product_id": "prod_ffc28f28d8",
+    "lead_magnet_id": "prod_c6dcc06055",
+    "warmth_score": 49,
+    "intent_reasons": [
+      "Buying intent: anyone recommend"
+    ],
+    "connection_note": "Hi there, I saw your post about Can anyone recommend a marketing agency who specialise in selling online courses. That topic caught my eye. Glad to connect.",
+    "post_accept_dm": "Thanks for connecting. Your post about Can anyone recommend a marketing agency who specialise in selling online courses stood out. I have a short resource, 10-Minute Warm Intent Checklist, that may help: https://example.com/warm-intent-checklist. Would that be useful?",
+    "casual_peer_dm": "Your point about Can anyone recommend a marketing agency who specialise in selling online courses resonated. What have you tried so far?",
+    "followup_dm": "Quick bump in case this got buried. Would the resource be useful, or is this not a priority right now?",
+    "status": "New",
+    "batch_slot": "Afternoon",
+    "connected_at": null,
+    "contacted_at": null,
+    "next_followup_at": null,
+    "icp_id": "default",
+    "created_at": "2027-01-02T13:10:37.653860"
+  },
+  {
+    "id": "lead_c55b4f4ef4d56669",
+    "name": "there",
+    "handle": "",
+    "headline": "Can anyone recommend a good subreddit/forum exclusively for sharing ...",
+    "platform": "Web",
+    "profile_url": "//duckduckgo.com/l/?uddg=https%3A%2F%2Fwww.reddit.com%2Fr%2Fmarketing%2Fcomments%2Fkqxuyn%2Fcan_anyone_recommend_a_good_subredditforum%2F&amp;rut=6430472e070fb1ffd1f20d162e6357e0a4a8368bf024afe090df3970e2b3f759",
+    "snippet": "For  marketing  communications + advertising industry professionals to discuss and ask questions related to  marketing  strategy, media planning, digital, social, search, campaigns, data science, email, user experience, content, copywriting, segmentation, attribution, data visualization, testing, optimization, and martech.",
+    "intent_signals": [
+      "anyone recommend"
+    ],
+    "competitor_complaint": false,
+    "product_id": "prod_ffc28f28d8",
+    "lead_magnet_id": "prod_c6dcc06055",
+    "warmth_score": 49,
+    "intent_reasons": [
+      "Buying intent: anyone recommend"
+    ],
+    "connection_note": "Hi there, I saw your post about marketing communications + advertising industry professionals to discuss and ask questions related. That topic caught my eye. Glad to connect.",
+    "post_accept_dm": "Thanks for connecting. Your post about marketing communications + advertising industry professionals to discuss and ask questions related stood out. I have a short resource, 10-Minute Warm Intent Checklist, that may help: https://example.com/warm-intent-checklist. Would that be useful?",
+    "casual_peer_dm": "Your point about marketing communications + advertising industry professionals to discuss and ask resonated. What have you tried so far?",
+    "followup_dm": "Quick bump in case this got buried. Would the resource be useful, or is this not a priority right now?",
+    "status": "New",
+    "batch_slot": "Morning",
+    "connected_at": null,
+    "contacted_at": null,
+    "next_followup_at": null,
+    "icp_id": "default",
+    "created_at": "2027-01-02T13:10:37.650462"
+  },
+  {
+    "id": "lead_1454bb9b5eb31fe2",
+    "name": "there",
+    "handle": "",
+    "headline": "Can anyone recommend a marketing agency who specialise in ... - Reddit",
+    "platform": "Web",
+    "profile_url": "//duckduckgo.com/l/?uddg=https%3A%2F%2Fwww.reddit.com%2Fr%2Fdigital_marketing%2Fcomments%2F10705s3%2Fcan_anyone_recommend_a_marketing_agency_who%2F&amp;rut=52fe4b8059de6f54eda12c0586480448414a54ddae9f208a39754f0f27370768",
+    "snippet": "For  marketing  communications + advertising industry professionals to discuss and ask questions related to  marketing  strategy, media planning, digital, social, search, campaigns, data science, email, user experience, content, copywriting, segmentation, attribution, data visualization, testing, optimization, and martech.",
+    "intent_signals": [
+      "anyone recommend"
+    ],
+    "competitor_complaint": false,
+    "product_id": "prod_ffc28f28d8",
+    "lead_magnet_id": "prod_c6dcc06055",
+    "warmth_score": 49,
+    "intent_reasons": [
+      "Buying intent: anyone recommend"
+    ],
+    "connection_note": "Hi there, I saw your post about marketing communications + advertising industry professionals to discuss and ask questions related. That topic caught my eye. Glad to connect.",
+    "post_accept_dm": "Thanks for connecting. Your post about marketing communications + advertising industry professionals to discuss and ask questions related stood out. I have a short resource, 10-Minute Warm Intent Checklist, that may help: https://example.com/warm-intent-checklist. Would that be useful?",
+    "casual_peer_dm": "Your point about marketing communications + advertising industry professionals to discuss and ask resonated. What have you tried so far?",
+    "followup_dm": "Quick bump in case this got buried. Would the resource be useful, or is this not a priority right now?",
+    "status": "New",
+    "batch_slot": "Evening",
+    "connected_at": null,
+    "contacted_at": null,
+    "next_followup_at": null,
+    "icp_id": "default",
+    "created_at": "2027-01-02T13:10:37.647527"
+  },
+  {
+    "id": "lead_72daf87e41500ec7",
+    "name": "there",
+    "handle": "",
+    "headline": "Anyone recommend any good marketing company? : r/msp - Reddit",
+    "platform": "Web",
+    "profile_url": "//duckduckgo.com/l/?uddg=https%3A%2F%2Fwww.reddit.com%2Fr%2Fmsp%2Fcomments%2Fl0bxqw%2Fanyone_recommend_any_good_marketing_company%2F&amp;rut=966ac8bf5af304e630bc92fa9f559af3aa53770c934c656f1fd4716b4fe255dc",
+    "snippet": "To explain further, we create a fair and frictionless relationship between buyers and sellers. Each campaign we create is personalized to our clients needs and we tie in multiple  marketing  strategies to create the desired result. We're constantly coming up with new ways to reach the right audience and mold to the digital market.",
+    "intent_signals": [
+      "anyone recommend"
+    ],
+    "competitor_complaint": false,
+    "product_id": "prod_ffc28f28d8",
+    "lead_magnet_id": "prod_c6dcc06055",
+    "warmth_score": 49,
+    "intent_reasons": [
+      "Buying intent: anyone recommend"
+    ],
+    "connection_note": "Hi there, I saw your post about To explain further, we create a fair and frictionless relationship between buyers. That topic caught my eye. Glad to connect.",
+    "post_accept_dm": "Thanks for connecting. Your post about To explain further, we create a fair and frictionless relationship between buyers stood out. I have a short resource, 10-Minute Warm Intent Checklist, that may help: https://example.com/warm-intent-checklist. Would that be useful?",
+    "casual_peer_dm": "Your point about To explain further, we create a fair and frictionless relationship between buyer resonated. What have you tried so far?",
+    "followup_dm": "Quick bump in case this got buried. Would the resource be useful, or is this not a priority right now?",
+    "status": "New",
+    "batch_slot": "Afternoon",
+    "connected_at": null,
+    "contacted_at": null,
+    "next_followup_at": null,
+    "icp_id": "default",
+    "created_at": "2027-01-02T13:10:37.644678"
+  },
+  {
+    "id": "lead_712b6cebaad18cce",
+    "name": "there",
+    "handle": "",
+    "headline": "The Best Completely Free Software Alternatives for Students ... - Reddit",
+    "platform": "Web",
+    "profile_url": "//duckduckgo.com/l/?uddg=https%3A%2F%2Fwww.reddit.com%2Fr%2Fgeek%2Fcomments%2Fbd1pxa%2Fthe_best_completely_free_software_alternatives%2F&amp;rut=687b1396e7dd8daec4cb6004bdedb9cb53ca7070dd0ec5cbc3260589c28ed6c4",
+    "snippet": "I would argue that the best free  alternative to  MATLAB for numerical computing is Python.",
+    "intent_signals": [
+      "alternative to"
+    ],
+    "competitor_complaint": false,
+    "product_id": "prod_ffc28f28d8",
+    "lead_magnet_id": "prod_c6dcc06055",
+    "warmth_score": 49,
+    "intent_reasons": [
+      "Buying intent: alternative to"
+    ],
+    "connection_note": "Hi there, I saw your post about I would argue that the best free alternative to MATLAB for numerical. That topic caught my eye. Glad to connect.",
+    "post_accept_dm": "Thanks for connecting. Your post about I would argue that the best free alternative to MATLAB for numerical stood out. I have a short resource, 10-Minute Warm Intent Checklist, that may help: https://example.com/warm-intent-checklist. Would that be useful?",
+    "casual_peer_dm": "Your point about I would argue that the best free alternative to MATLAB for numerical resonated. What have you tried so far?",
+    "followup_dm": "Quick bump in case this got buried. Would the resource be useful, or is this not a priority right now?",
+    "status": "New",
+    "batch_slot": "Morning",
+    "connected_at": null,
+    "contacted_at": null,
+    "next_followup_at": null,
+    "icp_id": "default",
+    "created_at": "2027-01-02T13:10:37.641554"
+  },
+  {
+    "id": "lead_4f4d622d8bb21ea6",
     "name": "there",
     "handle": "",
     "headline": "What software should I use as an alternative to Microsoft OneNote?",
     "platform": "Web",
-    "profile_url": "//duckduckgo.com/l/?uddg=https%3A%2F%2Fwww.reddit.com%2Fr%2Fsoftware%2Fcomments%2F18c94k8%2Fwhat_software_should_i_use_as_an_alternative_to%2F&amp;rut=b81fbe0af93a0c584a99d2b2c9fcd5362dafc02b3de65cc51e008022f6b8dd34",
+    "profile_url": "//duckduckgo.com/l/?uddg=https%3A%2F%2Fwww.reddit.com%2Fr%2Fsoftware%2Fcomments%2F18c94k8%2Fwhat_software_should_i_use_as_an_alternative_to%2F&amp;rut=848a9f83b3695a7efc018b989e786f4b334d49735c86c91dd66c0d6a90006c3e",
     "snippet": "I currently use OneNote because it's the only program I can use on my work computer that can sync what I write down to my other devices. So, if I write down a reminder on OneNote on my work computer, when I get home from work, I'll see that same note on my personal home computer as well. OneNote can also sync the notes I write down on my phone. (I have an Android phone, a Windows work computer ...",
     "intent_signals": [
       "alternative to"
     ],
     "competitor_complaint": false,
-    "product_id": "prod_5b08ea9b17",
+    "product_id": "prod_ffc28f28d8",
     "lead_magnet_id": null,
     "warmth_score": 49,
     "intent_reasons": [
@@ -177,59 +327,29 @@
     "contacted_at": null,
     "next_followup_at": null,
     "icp_id": "default",
-    "created_at": "2027-01-01T23:19:59.921872"
+    "created_at": "2027-01-02T13:10:37.639194"
   },
   {
-    "id": "lead_094fdb041266b65c",
+    "id": "lead_28aa2929649ac858",
     "name": "there",
     "handle": "",
-    "headline": "The Best Completely Free Software Alternatives for Students ... - Reddit",
+    "headline": "what software that's alternative to the microsoft office apps ... - Reddit",
     "platform": "Web",
-    "profile_url": "//duckduckgo.com/l/?uddg=https%3A%2F%2Fwww.reddit.com%2Fr%2Fgeek%2Fcomments%2Fbd1pxa%2Fthe_best_completely_free_software_alternatives%2F&amp;rut=4c5730ff33ab7f5259f4608d8c2c7b3749243f3402073725ce56465ef7352360",
-    "snippet": "I would argue that the best free  alternative to  MATLAB for numerical computing is Python.",
+    "profile_url": "//duckduckgo.com/l/?uddg=https%3A%2F%2Fwww.reddit.com%2Fr%2Fsoftware%2Fcomments%2Fpfm6rz%2Fwhat_software_thats_alternative_to_the_microsoft%2F&amp;rut=8f9aa148ae498fec233a166fa205de70b022eee33ccab672afddbedc1fbefb5a",
+    "snippet": "what  software  that's  alternative to  the microsoft office apps that's absolutely free?",
     "intent_signals": [
       "alternative to"
     ],
     "competitor_complaint": false,
-    "product_id": "prod_5b08ea9b17",
-    "lead_magnet_id": "prod_d5bfbfe218",
+    "product_id": "prod_ffc28f28d8",
+    "lead_magnet_id": null,
     "warmth_score": 49,
     "intent_reasons": [
       "Buying intent: alternative to"
     ],
-    "connection_note": "Hi there, I saw your post about I would argue that the best free alternative to MATLAB for numerical. That topic caught my eye. Glad to connect.",
-    "post_accept_dm": "Thanks for connecting. Your post about I would argue that the best free alternative to MATLAB for numerical stood out. I have a short resource, 10-Minute Warm Intent Checklist, that may help: https://example.com/warm-intent-checklist. Would that be useful?",
-    "casual_peer_dm": "Your point about I would argue that the best free alternative to MATLAB for numerical resonated. What have you tried so far?",
-    "followup_dm": "Quick bump in case this got buried. Would the resource be useful, or is this not a priority right now?",
-    "status": "New",
-    "batch_slot": "Morning",
-    "connected_at": null,
-    "contacted_at": null,
-    "next_followup_at": null,
-    "icp_id": "default",
-    "created_at": "2027-01-01T23:19:59.926020"
-  },
-  {
-    "id": "lead_4f376d997091b586",
-    "name": "there",
-    "handle": "",
-    "headline": "Anyone recommend any good marketing company? : r/msp - Reddit",
-    "platform": "Web",
-    "profile_url": "//duckduckgo.com/l/?uddg=https%3A%2F%2Fwww.reddit.com%2Fr%2Fmsp%2Fcomments%2Fl0bxqw%2Fanyone_recommend_any_good_marketing_company%2F&amp;rut=402fe109066d6ef01dbbe75046ec58ef92ee0f82fcf211811ccf0462635ceb0b",
-    "snippet": "To explain further, we create a fair and frictionless relationship between buyers and sellers. Each campaign we create is personalized to our clients needs and we tie in multiple  marketing  strategies to create the desired result. We're constantly coming up with new ways to reach the right audience and mold to the digital market.",
-    "intent_signals": [
-      "anyone recommend"
-    ],
-    "competitor_complaint": false,
-    "product_id": "prod_5b08ea9b17",
-    "lead_magnet_id": "prod_d5bfbfe218",
-    "warmth_score": 49,
-    "intent_reasons": [
-      "Buying intent: anyone recommend"
-    ],
-    "connection_note": "Hi there, I saw your post about To explain further, we create a fair and frictionless relationship between buyers. That topic caught my eye. Glad to connect.",
-    "post_accept_dm": "Thanks for connecting. Your post about To explain further, we create a fair and frictionless relationship between buyers stood out. I have a short resource, 10-Minute Warm Intent Checklist, that may help: https://example.com/warm-intent-checklist. Would that be useful?",
-    "casual_peer_dm": "Your point about To explain further, we create a fair and frictionless relationship between buyer resonated. What have you tried so far?",
+    "connection_note": "Hi there, I saw your post about what software that's alternative to the microsoft office apps that's absolutely free. That topic caught my eye. Glad to connect.",
+    "post_accept_dm": "Thanks for connecting. Your post about what software that's alternative to the microsoft office apps that's absolutely free stood out. I have a short resource, IntentScout AI Warm Intent Engine, that may help: https://example.com/intentscout. Would that be useful?",
+    "casual_peer_dm": "Your point about what software that's alternative to the microsoft office apps that's absolutely resonated. What have you tried so far?",
     "followup_dm": "Quick bump in case this got buried. Would the resource be useful, or is this not a priority right now?",
     "status": "New",
     "batch_slot": "Afternoon",
@@ -237,59 +357,29 @@
     "contacted_at": null,
     "next_followup_at": null,
     "icp_id": "default",
-    "created_at": "2027-01-01T23:19:59.931571"
+    "created_at": "2027-01-02T13:10:37.635877"
   },
   {
-    "id": "lead_ba02feb29a43fb87",
+    "id": "lead_1fc300ae657abe63",
     "name": "there",
     "handle": "",
-    "headline": "Can anyone recommend a marketing agency who specialise in ... - Reddit",
+    "headline": "A curated list of free and open source alternatives to proprietary ...",
     "platform": "Web",
-    "profile_url": "//duckduckgo.com/l/?uddg=https%3A%2F%2Fwww.reddit.com%2Fr%2Fdigital_marketing%2Fcomments%2F10705s3%2Fcan_anyone_recommend_a_marketing_agency_who%2F&amp;rut=0ce96f33b2e9ce7dc4db417e152adb6ad8097e8233aeed612894b908fa179876",
-    "snippet": "For  marketing  communications + advertising industry professionals to discuss and ask questions related to  marketing  strategy, media planning, digital, social, search, campaigns, data science, email, user experience, content, copywriting, segmentation, attribution, data visualization, testing, optimization, and martech.",
+    "profile_url": "//duckduckgo.com/l/?uddg=https%3A%2F%2Fwww.reddit.com%2Fr%2Fprivacy%2Fcomments%2Fgxzoll%2Fa_curated_list_of_free_and_open_source%2F&amp;rut=467efb0ef52efb394a257d06a90d508eb858b91ef1c5f09e77e7c3c4150055b7",
+    "snippet": "Miscellaneous services Nextcloud  Alternative to  Google Drive/Dropbox — Nextcloud is a suite of client-server  software  for creating and using file hosting services. Nextcloud is free and open-source, which means that anyone is allowed to install and operate it on their own private server devices.",
     "intent_signals": [
-      "anyone recommend"
+      "alternative to"
     ],
     "competitor_complaint": false,
-    "product_id": "prod_5b08ea9b17",
-    "lead_magnet_id": "prod_d5bfbfe218",
+    "product_id": "prod_ffc28f28d8",
+    "lead_magnet_id": "prod_c6dcc06055",
     "warmth_score": 49,
     "intent_reasons": [
-      "Buying intent: anyone recommend"
+      "Buying intent: alternative to"
     ],
-    "connection_note": "Hi there, I saw your post about marketing communications + advertising industry professionals to discuss and ask questions related. That topic caught my eye. Glad to connect.",
-    "post_accept_dm": "Thanks for connecting. Your post about marketing communications + advertising industry professionals to discuss and ask questions related stood out. I have a short resource, 10-Minute Warm Intent Checklist, that may help: https://example.com/warm-intent-checklist. Would that be useful?",
-    "casual_peer_dm": "Your point about marketing communications + advertising industry professionals to discuss and ask resonated. What have you tried so far?",
-    "followup_dm": "Quick bump in case this got buried. Would the resource be useful, or is this not a priority right now?",
-    "status": "New",
-    "batch_slot": "Evening",
-    "connected_at": null,
-    "contacted_at": null,
-    "next_followup_at": null,
-    "icp_id": "default",
-    "created_at": "2027-01-01T23:19:59.936707"
-  },
-  {
-    "id": "lead_f6edcceb44d4d06e",
-    "name": "there",
-    "handle": "",
-    "headline": "Can anyone recommend a good subreddit/forum exclusively for sharing ...",
-    "platform": "Web",
-    "profile_url": "//duckduckgo.com/l/?uddg=https%3A%2F%2Fwww.reddit.com%2Fr%2Fmarketing%2Fcomments%2Fkqxuyn%2Fcan_anyone_recommend_a_good_subredditforum%2F&amp;rut=0db776c015ce2727845c4a2c7afdeef5861fe64c1424867841dea9bcbca51c57",
-    "snippet": "For  marketing  communications + advertising industry professionals to discuss and ask questions related to  marketing  strategy, media planning, digital, social, search, campaigns, data science, email, user experience, content, copywriting, segmentation, attribution, data visualization, testing, optimization, and martech.",
-    "intent_signals": [
-      "anyone recommend"
-    ],
-    "competitor_complaint": false,
-    "product_id": "prod_5b08ea9b17",
-    "lead_magnet_id": "prod_d5bfbfe218",
-    "warmth_score": 49,
-    "intent_reasons": [
-      "Buying intent: anyone recommend"
-    ],
-    "connection_note": "Hi there, I saw your post about marketing communications + advertising industry professionals to discuss and ask questions related. That topic caught my eye. Glad to connect.",
-    "post_accept_dm": "Thanks for connecting. Your post about marketing communications + advertising industry professionals to discuss and ask questions related stood out. I have a short resource, 10-Minute Warm Intent Checklist, that may help: https://example.com/warm-intent-checklist. Would that be useful?",
-    "casual_peer_dm": "Your point about marketing communications + advertising industry professionals to discuss and ask resonated. What have you tried so far?",
+    "connection_note": "Hi there, I saw your post about Miscellaneous services Nextcloud Alternative to Google Drive/Dropbox — Nextcloud is a suite. That topic caught my eye. Glad to connect.",
+    "post_accept_dm": "Thanks for connecting. Your post about Miscellaneous services Nextcloud Alternative to Google Drive/Dropbox — Nextcloud is a suite stood out. I have a short resource, 10-Minute Warm Intent Checklist, that may help: https://example.com/warm-intent-checklist. Would that be useful?",
+    "casual_peer_dm": "Your point about Miscellaneous services Nextcloud Alternative to Google Drive/Dropbox — Nextcloud resonated. What have you tried so far?",
     "followup_dm": "Quick bump in case this got buried. Would the resource be useful, or is this not a priority right now?",
     "status": "New",
     "batch_slot": "Morning",
@@ -297,59 +387,29 @@
     "contacted_at": null,
     "next_followup_at": null,
     "icp_id": "default",
-    "created_at": "2027-01-01T23:19:59.941861"
+    "created_at": "2027-01-02T13:10:37.633648"
   },
   {
-    "id": "lead_ea4d0d3607cf8c65",
+    "id": "lead_29c86c8dffdd9237",
     "name": "there",
     "handle": "",
-    "headline": "Can anyone recommend a marketing agency who specialise in ... - Reddit",
+    "headline": "Free alternatives to paid software : r/coolguides - Reddit",
     "platform": "Web",
-    "profile_url": "//duckduckgo.com/l/?uddg=https%3A%2F%2Fwww.reddit.com%2Fr%2FDigitalMarketing%2Fcomments%2F107050q%2Fcan_anyone_recommend_a_marketing_agency_who%2F&amp;rut=bd49c69b92367a11bf1d479e59fdaf6dbc75a5889e9232f73d31d79057ad6024",
-    "snippet": "Can  anyone recommend  a  marketing  agency who specialise in selling online courses? I have an online course doing between $5k-10kp/m, and would like to scale with professional help. Problem is, every man and his dog claim to be digital  marketing  experts for online courses, and most of them aren't (or if they do, they're far from industry-leading).",
+    "profile_url": "//duckduckgo.com/l/?uddg=https%3A%2F%2Fwww.reddit.com%2Fr%2Fcoolguides%2Fcomments%2Fpoc9mi%2Ffree_alternatives_to_paid_software%2F&amp;rut=9404076351bbff1fdcbf95f2e4994b6384e6d104f54d97b29dc33b82dfca20b3",
+    "snippet": "Krita is a great  alternative to  Photoshop if you're using it for digital art/drawing.",
     "intent_signals": [
-      "anyone recommend"
+      "alternative to"
     ],
     "competitor_complaint": false,
-    "product_id": "prod_5b08ea9b17",
-    "lead_magnet_id": "prod_d5bfbfe218",
+    "product_id": "prod_ffc28f28d8",
+    "lead_magnet_id": "prod_c6dcc06055",
     "warmth_score": 49,
     "intent_reasons": [
-      "Buying intent: anyone recommend"
+      "Buying intent: alternative to"
     ],
-    "connection_note": "Hi there, I saw your post about Can anyone recommend a marketing agency who specialise in selling online courses. That topic caught my eye. Glad to connect.",
-    "post_accept_dm": "Thanks for connecting. Your post about Can anyone recommend a marketing agency who specialise in selling online courses stood out. I have a short resource, 10-Minute Warm Intent Checklist, that may help: https://example.com/warm-intent-checklist. Would that be useful?",
-    "casual_peer_dm": "Your point about Can anyone recommend a marketing agency who specialise in selling online courses resonated. What have you tried so far?",
-    "followup_dm": "Quick bump in case this got buried. Would the resource be useful, or is this not a priority right now?",
-    "status": "New",
-    "batch_slot": "Afternoon",
-    "connected_at": null,
-    "contacted_at": null,
-    "next_followup_at": null,
-    "icp_id": "default",
-    "created_at": "2027-01-01T23:19:59.947951"
-  },
-  {
-    "id": "lead_d68760e41b2d9e61",
-    "name": "there",
-    "handle": "",
-    "headline": "Can anyone recommend some good marketing documentaries ? have ... - Reddit",
-    "platform": "Web",
-    "profile_url": "//duckduckgo.com/l/?uddg=https%3A%2F%2Fwww.reddit.com%2Fr%2Fmarketing%2Fcomments%2Fiugl69%2Fcan_anyone_recommend_some_good_marketing%2F&amp;rut=33efc93839c9d8ece8d3c71ef90bb36c7bc2ffff189c6d19d3ca4cb84cb88161",
-    "snippet": "For  marketing  communications + advertising industry professionals to discuss and ask questions related to  marketing  strategy, media planning, digital, social, search, campaigns, data science, email, user experience, content, copywriting, segmentation, attribution, data visualization, testing, optimization, and martech.",
-    "intent_signals": [
-      "anyone recommend"
-    ],
-    "competitor_complaint": false,
-    "product_id": "prod_5b08ea9b17",
-    "lead_magnet_id": "prod_d5bfbfe218",
-    "warmth_score": 49,
-    "intent_reasons": [
-      "Buying intent: anyone recommend"
-    ],
-    "connection_note": "Hi there, I saw your post about marketing communications + advertising industry professionals to discuss and ask questions related. That topic caught my eye. Glad to connect.",
-    "post_accept_dm": "Thanks for connecting. Your post about marketing communications + advertising industry professionals to discuss and ask questions related stood out. I have a short resource, 10-Minute Warm Intent Checklist, that may help: https://example.com/warm-intent-checklist. Would that be useful?",
-    "casual_peer_dm": "Your point about marketing communications + advertising industry professionals to discuss and ask resonated. What have you tried so far?",
+    "connection_note": "Hi there, I saw your post about Krita is a great alternative to Photoshop if you're using it for. That topic caught my eye. Glad to connect.",
+    "post_accept_dm": "Thanks for connecting. Your post about Krita is a great alternative to Photoshop if you're using it for stood out. I have a short resource, 10-Minute Warm Intent Checklist, that may help: https://example.com/warm-intent-checklist. Would that be useful?",
+    "casual_peer_dm": "Your point about Krita is a great alternative to Photoshop if you're using it for resonated. What have you tried so far?",
     "followup_dm": "Quick bump in case this got buried. Would the resource be useful, or is this not a priority right now?",
     "status": "New",
     "batch_slot": "Evening",
@@ -357,29 +417,59 @@
     "contacted_at": null,
     "next_followup_at": null,
     "icp_id": "default",
-    "created_at": "2027-01-01T23:19:59.953244"
+    "created_at": "2027-01-02T13:10:37.630601"
   },
   {
-    "id": "lead_b7340f5d5ec17782",
+    "id": "lead_ef3adc76a48aa315",
     "name": "there",
     "handle": "",
-    "headline": "Can anyone recommend me useful online marketing tools?",
+    "headline": "A curated list of mostly free and open source alternatives to ... - Reddit",
     "platform": "Web",
-    "profile_url": "//duckduckgo.com/l/?uddg=https%3A%2F%2Fwww.reddit.com%2Fr%2Fdigital_marketing%2Fcomments%2Fjrejur%2Fcan_anyone_recommend_me_useful_online_marketing%2F&amp;rut=de716299fc865c6c0953ca97f0edc34263ce19bcad9fe74b8b11fee4ddbefc89",
-    "snippet": "173K subscribers in the digital_marketing community. For digital  marketing  news, best practices, strategy, and learning.",
+    "profile_url": "//duckduckgo.com/l/?uddg=https%3A%2F%2Fwww.reddit.com%2Fr%2Fopensource%2Fcomments%2Fgxac4h%2Fa_curated_list_of_mostly_free_and_open_source%2F&amp;rut=8cac8a49e76e7420df522294c41025268afe752cbc0395b3dd617dfee59bb124",
+    "snippet": "LibreOffice:  alternative to  Microsoft office and Google Docs - an office suite that even offers some features that proprietary  software  doesn't, such as pdf document editing and a program specifically designed to write complex math equations.",
     "intent_signals": [
-      "anyone recommend"
+      "alternative to"
     ],
     "competitor_complaint": false,
-    "product_id": "prod_5b08ea9b17",
-    "lead_magnet_id": "prod_d5bfbfe218",
+    "product_id": "prod_ffc28f28d8",
+    "lead_magnet_id": "prod_c6dcc06055",
     "warmth_score": 49,
     "intent_reasons": [
-      "Buying intent: anyone recommend"
+      "Buying intent: alternative to"
     ],
-    "connection_note": "Hi there, I saw your post about 173K subscribers in the digital_marketing community. That topic caught my eye. Glad to connect.",
-    "post_accept_dm": "Thanks for connecting. Your post about 173K subscribers in the digital_marketing community stood out. I have a short resource, 10-Minute Warm Intent Checklist, that may help: https://example.com/warm-intent-checklist. Would that be useful?",
-    "casual_peer_dm": "Your point about 173K subscribers in the digital_marketing community resonated. What have you tried so far?",
+    "connection_note": "Hi there, I saw your post about LibreOffice: alternative to Microsoft office and Google Docs - an office suite. That topic caught my eye. Glad to connect.",
+    "post_accept_dm": "Thanks for connecting. Your post about LibreOffice: alternative to Microsoft office and Google Docs - an office suite stood out. I have a short resource, 10-Minute Warm Intent Checklist, that may help: https://example.com/warm-intent-checklist. Would that be useful?",
+    "casual_peer_dm": "Your point about LibreOffice: alternative to Microsoft office and Google Docs - an office suite resonated. What have you tried so far?",
+    "followup_dm": "Quick bump in case this got buried. Would the resource be useful, or is this not a priority right now?",
+    "status": "New",
+    "batch_slot": "Afternoon",
+    "connected_at": null,
+    "contacted_at": null,
+    "next_followup_at": null,
+    "icp_id": "default",
+    "created_at": "2027-01-02T13:10:37.628224"
+  },
+  {
+    "id": "lead_0f2a803b5eb11dc8",
+    "name": "there",
+    "handle": "",
+    "headline": "What are some good websites to find software? (Preferably open ... - Reddit",
+    "platform": "Web",
+    "profile_url": "//duckduckgo.com/l/?uddg=https%3A%2F%2Fwww.reddit.com%2Fr%2Fsoftware%2Fcomments%2Fiejy35%2Fwhat_are_some_good_websites_to_find_software%2F&amp;rut=3cfee97847b070a0f4d105c63675a9cec3b2e342efd90a9b227376256ba591e9",
+    "snippet": "Free  alternative to   Software  X Open source  alternative to   Software  Y Or just find some new cool  software  trending",
+    "intent_signals": [
+      "alternative to"
+    ],
+    "competitor_complaint": false,
+    "product_id": "prod_ffc28f28d8",
+    "lead_magnet_id": "prod_c6dcc06055",
+    "warmth_score": 49,
+    "intent_reasons": [
+      "Buying intent: alternative to"
+    ],
+    "connection_note": "Hi there, I saw your post about Free alternative to Software X Open source alternative to Software Y Or. That topic caught my eye. Glad to connect.",
+    "post_accept_dm": "Thanks for connecting. Your post about Free alternative to Software X Open source alternative to Software Y Or stood out. I have a short resource, 10-Minute Warm Intent Checklist, that may help: https://example.com/warm-intent-checklist. Would that be useful?",
+    "casual_peer_dm": "Your point about Free alternative to Software X Open source alternative to Software Y Or resonated. What have you tried so far?",
     "followup_dm": "Quick bump in case this got buried. Would the resource be useful, or is this not a priority right now?",
     "status": "New",
     "batch_slot": "Morning",
@@ -387,67 +477,7 @@
     "contacted_at": null,
     "next_followup_at": null,
     "icp_id": "default",
-    "created_at": "2027-01-01T23:19:59.957399"
-  },
-  {
-    "id": "lead_a2bcd0c15dc43de4",
-    "name": "there",
-    "handle": "",
-    "headline": "Is anyone currently shopping around for marketing automation ... - Reddit",
-    "platform": "Web",
-    "profile_url": "//duckduckgo.com/l/?uddg=https%3A%2F%2Fwww.reddit.com%2Fr%2Fmarketing%2Fcomments%2F1p73fh%2Fis_anyone_currently_shopping_around_for_marketing%2F&amp;rut=50bf76cab8246bc73ff7e5e9efca1bd1882bc0594e33aa0d730d474d4183102f",
-    "snippet": "None of the plans seem to really work: we're a small B2B company with a lot of contacts. HubSpot's startup costs are astronomical, but Marketo looks too huge and too complicated for us. Note: We have 3 sales people, 1 customer relations person, and 1  marketing  person (me). Can  anyone recommend  good  marketing  automation that can grow with your ...",
-    "intent_signals": [
-      "anyone recommend"
-    ],
-    "competitor_complaint": false,
-    "product_id": "prod_5b08ea9b17",
-    "lead_magnet_id": "prod_d5bfbfe218",
-    "warmth_score": 49,
-    "intent_reasons": [
-      "Buying intent: anyone recommend"
-    ],
-    "connection_note": "Hi there, I saw your post about Can anyone recommend good marketing automation that can grow with your. That topic caught my eye. Glad to connect.",
-    "post_accept_dm": "Thanks for connecting. Your post about Can anyone recommend good marketing automation that can grow with your stood out. I have a short resource, 10-Minute Warm Intent Checklist, that may help: https://example.com/warm-intent-checklist. Would that be useful?",
-    "casual_peer_dm": "Your point about Can anyone recommend good marketing automation that can grow with your resonated. What have you tried so far?",
-    "followup_dm": "Quick bump in case this got buried. Would the resource be useful, or is this not a priority right now?",
-    "status": "New",
-    "batch_slot": "Afternoon",
-    "connected_at": null,
-    "contacted_at": null,
-    "next_followup_at": null,
-    "icp_id": "default",
-    "created_at": "2027-01-01T23:19:59.963329"
-  },
-  {
-    "id": "lead_ecb3e33173565d38",
-    "name": "there",
-    "handle": "",
-    "headline": "Can anyone recommend a good content marketing service?",
-    "platform": "Web",
-    "profile_url": "//duckduckgo.com/l/?uddg=https%3A%2F%2Fwww.reddit.com%2Fr%2FSEO%2Fcomments%2Fj7w2ys%2Fcan_anyone_recommend_a_good_content_marketing%2F&amp;rut=c38d1097e19a926eac82df12284ccbed658d821625d278a0fd9f5a8049e5cf91",
-    "snippet": "Can  anyone recommend  a good content  marketing  service? When I say content  marketing  I'm obviously meaning, a business creates a great bit of content and then another business is paid to manually outreach to other business/blog that would be interested in this content with the aim of building backlinks and brand awareness.",
-    "intent_signals": [
-      "anyone recommend"
-    ],
-    "competitor_complaint": false,
-    "product_id": "prod_5b08ea9b17",
-    "lead_magnet_id": "prod_d5bfbfe218",
-    "warmth_score": 49,
-    "intent_reasons": [
-      "Buying intent: anyone recommend"
-    ],
-    "connection_note": "Hi there, I saw your post about Can anyone recommend a good content marketing service. That topic caught my eye. Glad to connect.",
-    "post_accept_dm": "Thanks for connecting. Your post about Can anyone recommend a good content marketing service stood out. I have a short resource, 10-Minute Warm Intent Checklist, that may help: https://example.com/warm-intent-checklist. Would that be useful?",
-    "casual_peer_dm": "Your point about Can anyone recommend a good content marketing service resonated. What have you tried so far?",
-    "followup_dm": "Quick bump in case this got buried. Would the resource be useful, or is this not a priority right now?",
-    "status": "New",
-    "batch_slot": "Evening",
-    "connected_at": null,
-    "contacted_at": null,
-    "next_followup_at": null,
-    "icp_id": "default",
-    "created_at": "2027-01-01T23:19:59.968826"
+    "created_at": "2027-01-02T13:10:37.625341"
   },
   {
     "id": "lead_ee2d0a80a6080c7a",
@@ -480,327 +510,26 @@
     "created_at": "2027-01-01T23:19:59.973851"
   },
   {
-    "id": "lead_a011ccff71a2b9e8",
-    "name": "Public web author",
+    "id": "lead_ecb3e33173565d38",
+    "name": "there",
     "handle": "",
-    "headline": "I built an enrichment workflow that turned hours of manual prospect ...",
+    "headline": "Can anyone recommend a good content marketing service?",
     "platform": "Web",
-    "profile_url": "//duckduckgo.com/l/?uddg=https%3A%2F%2Fwww.linkedin.com%2Fposts%2Fswapnilem08_i%2Dbuilt%2Dan%2Denrichment%2Dworkflow%2Dthat%2Dturned%2Dactivity%2D7495934065938923520%2DXOPZ&amp;rut=07b84f0c96f784e76f58193f0fb92b06131e178f807bf4f9de53688449840a2e",
-    "snippet": "I built an enrichment workflow that turned hours of manual prospect research into a repeatable system. Find Companies → Company Info → Founder → First Name → LinkedIn → Work Email → ...",
+    "profile_url": "//duckduckgo.com/l/?uddg=https%3A%2F%2Fwww.reddit.com%2Fr%2FSEO%2Fcomments%2Fj7w2ys%2Fcan_anyone_recommend_a_good_content_marketing%2F&amp;rut=c38d1097e19a926eac82df12284ccbed658d821625d278a0fd9f5a8049e5cf91",
+    "snippet": "Can  anyone recommend  a good content  marketing  service? When I say content  marketing  I'm obviously meaning, a business creates a great bit of content and then another business is paid to manually outreach to other business/blog that would be interested in this content with the aim of building backlinks and brand awareness.",
     "intent_signals": [
-      "manual prospect research"
+      "anyone recommend"
     ],
     "competitor_complaint": false,
-    "product_id": "prod_0692ccc145",
-    "lead_magnet_id": "prod_b6da1e5ea0",
-    "warmth_score": 33,
-    "intent_reasons": [
-      "Pain point: manual prospect research"
-    ],
-    "connection_note": "Hi Public web author, saw your post about I built an enrichment workflow that turned hours of manual prospect research into a repeatable syste. Thought it was a useful perspective and would be glad to connect.",
-    "post_accept_dm": "Thanks for connecting. I saw your post about I built an enrichment workflow that turned hours of manual prospect research into a repeat. I have a short resource on 10-Minute Warm Intent Checklist that may be useful: https://example.com/warm-intent-checklist. Would that help?",
-    "casual_peer_dm": "Your point about I built an enrichment workflow that turned hours of manual prospect research int resonated. What have you tried so far?",
-    "followup_dm": "Quick bump in case this got buried. Would the resource be useful, or is this not a priority right now?",
-    "status": "New",
-    "batch_slot": "Morning",
-    "connected_at": null,
-    "contacted_at": null,
-    "next_followup_at": null,
-    "icp_id": "default",
-    "created_at": "2026-12-29T18:30:35.098765"
-  },
-  {
-    "id": "lead_84576e2b101e235a",
-    "name": "Public web author",
-    "handle": "",
-    "headline": "Manual vs AI Prospect Research: What&#x27;s Your Team&#x27;s Approach?",
-    "platform": "Web",
-    "profile_url": "//duckduckgo.com/l/?uddg=https%3A%2F%2Fwww.linkedin.com%2Fposts%2Fkhurram%2Dkhurshid%2D1a5b11196_aiprospecting%2Dsalesops%2Db2bsales%2Dactivity%2D7485241512318889984%2D%2DIoy&amp;rut=35748e96e605a4cf0d8b9a79425e7be24803629ad0caca82e8a8448a2a4862d7",
-    "snippet": "1. Manual prospect research for every account 2. AI prospecting for first-pass research, then human review 3. Fully templated research with only light customization 4.",
-    "intent_signals": [
-      "manual prospect research"
-    ],
-    "competitor_complaint": false,
-    "product_id": "prod_0692ccc145",
-    "lead_magnet_id": "prod_b6da1e5ea0",
-    "warmth_score": 33,
-    "intent_reasons": [
-      "Pain point: manual prospect research"
-    ],
-    "connection_note": "Hi Public web author, saw your post about 1. Manual prospect research for every account 2. AI prospecting for first-pass research, then human. Thought it was a useful perspective and would be glad to connect.",
-    "post_accept_dm": "Thanks for connecting. I saw your post about 1. Manual prospect research for every account 2. AI prospecting for first-pass research, t. I have a short resource on 10-Minute Warm Intent Checklist that may be useful: https://example.com/warm-intent-checklist. Would that help?",
-    "casual_peer_dm": "Your point about 1. Manual prospect research for every account 2. AI prospecting for first-pass r resonated. What have you tried so far?",
-    "followup_dm": "Quick bump in case this got buried. Would the resource be useful, or is this not a priority right now?",
-    "status": "New",
-    "batch_slot": "Evening",
-    "connected_at": null,
-    "contacted_at": null,
-    "next_followup_at": null,
-    "icp_id": "default",
-    "created_at": "2026-12-29T18:30:35.081001"
-  },
-  {
-    "id": "lead_dac29bacbc8881e0",
-    "name": "Public web author",
-    "handle": "",
-    "headline": "SDRs Waste Half Their Day on Manual Prospect Research",
-    "platform": "Web",
-    "profile_url": "//duckduckgo.com/l/?uddg=https%3A%2F%2Fwww.linkedin.com%2Fposts%2Fleadgenguys_b2bsales%2Dsalesprospecting%2Dleadgeneration%2Dactivity%2D7503444885161549824%2Dn7AV&amp;rut=e10a654fc1783a791da97e574c2cbd79792f7a74e15588e91259cc6af3b118e5",
-    "snippet": "Why SDRs waste half their day on manual prospect research instead of closing deals. Your SDRs aren&#x27;t failing at outbound sales. They&#x27;re failing at finding the right people to reach out to. When ...",
-    "intent_signals": [
-      "manual prospect research"
-    ],
-    "competitor_complaint": false,
-    "product_id": "prod_0692ccc145",
-    "lead_magnet_id": "prod_b6da1e5ea0",
-    "warmth_score": 33,
-    "intent_reasons": [
-      "Pain point: manual prospect research"
-    ],
-    "connection_note": "Hi Public web author, saw your post about Why SDRs waste half their day on manual prospect research instead of closing deals. Your SDRs aren&#. Thought it was a useful perspective and would be glad to connect.",
-    "post_accept_dm": "Thanks for connecting. I saw your post about Why SDRs waste half their day on manual prospect research instead of closing deals. Your S. I have a short resource on 10-Minute Warm Intent Checklist that may be useful: https://example.com/warm-intent-checklist. Would that help?",
-    "casual_peer_dm": "Your point about Why SDRs waste half their day on manual prospect research instead of closing dea resonated. What have you tried so far?",
-    "followup_dm": "Quick bump in case this got buried. Would the resource be useful, or is this not a priority right now?",
-    "status": "New",
-    "batch_slot": "Afternoon",
-    "connected_at": null,
-    "contacted_at": null,
-    "next_followup_at": null,
-    "icp_id": "default",
-    "created_at": "2026-12-29T18:30:35.060613"
-  },
-  {
-    "id": "lead_1f0f8f675d93775b",
-    "name": "Public web author",
-    "handle": "",
-    "headline": "Manual prospect research is dead… here&#x27;s what&#x27;s ... - LinkedIn",
-    "platform": "Web",
-    "profile_url": "//duckduckgo.com/l/?uddg=https%3A%2F%2Fwww.linkedin.com%2Fposts%2Faamirbajwa_manual%2Dprospect%2Dresearch%2Dis%2Ddead%2Dheres%2Dactivity%2D7357039973000241152%2D3zZn&amp;rut=7b800acfbd81a3a9e356c4c8195e7d91adb314f2b0827c19e23db2174b21556c",
-    "snippet": "Manual prospect research is dead… here&#x27;s what&#x27;s replacing it. I watched an SDR at a $2B company spend nearly an hour researching one prospect. He had 10 browser tabs open...",
-    "intent_signals": [
-      "manual prospect research"
-    ],
-    "competitor_complaint": false,
-    "product_id": "prod_0692ccc145",
-    "lead_magnet_id": "prod_b6da1e5ea0",
-    "warmth_score": 33,
-    "intent_reasons": [
-      "Pain point: manual prospect research"
-    ],
-    "connection_note": "Hi Public web author, saw your post about Manual prospect research is dead… here&#x27;s what&#x27;s replacing it. I watched an SDR at a $2B co. Thought it was a useful perspective and would be glad to connect.",
-    "post_accept_dm": "Thanks for connecting. I saw your post about Manual prospect research is dead… here&#x27;s what&#x27;s replacing it. I watched an SDR a. I have a short resource on 10-Minute Warm Intent Checklist that may be useful: https://example.com/warm-intent-checklist. Would that help?",
-    "casual_peer_dm": "Your point about Manual prospect research is dead… here&#x27;s what&#x27;s replacing it. I watche resonated. What have you tried so far?",
-    "followup_dm": "Quick bump in case this got buried. Would the resource be useful, or is this not a priority right now?",
-    "status": "New",
-    "batch_slot": "Morning",
-    "connected_at": null,
-    "contacted_at": null,
-    "next_followup_at": null,
-    "icp_id": "default",
-    "created_at": "2026-12-29T18:30:35.034291"
-  },
-  {
-    "id": "lead_9bf380a7f9a456e5",
-    "name": "Public web author",
-    "handle": "",
-    "headline": "Manual Prospect Research Drains SDR Time, Clean Data Fixes ... - LinkedIn",
-    "platform": "Web",
-    "profile_url": "//duckduckgo.com/l/?uddg=https%3A%2F%2Fwww.linkedin.com%2Fposts%2Fleadgenguys_how%2Dmanual%2Dprospect%2Dresearch%2Ddrains%2Dsdr%2Dselling%2Dactivity%2D7514558223664873472%2DMS0H&amp;rut=5811cdc50ef30517000c85bf4fff170a3f3f6b0fcf6cd7b9cb65b5443c4ece2f",
-    "snippet": "How manual prospect research drains SDR selling time and how clean data fixes outbound pipeline. *** Your SDRs didn&#x27;t join your team to spend 15 hours a week cross-referencing LinkedIn profiles ...",
-    "intent_signals": [
-      "manual prospect research",
-      "pipeline"
-    ],
-    "competitor_complaint": false,
-    "product_id": "prod_0692ccc145",
-    "lead_magnet_id": "prod_b6da1e5ea0",
-    "warmth_score": 41,
-    "intent_reasons": [
-      "Pain point: manual prospect research, pipeline"
-    ],
-    "connection_note": "Hi Public web author, saw your post about How manual prospect research drains SDR selling time and how clean data fixes outbound pipeline. ***. Thought it was a useful perspective and would be glad to connect.",
-    "post_accept_dm": "Thanks for connecting. I saw your post about How manual prospect research drains SDR selling time and how clean data fixes outbound pip. I have a short resource on 10-Minute Warm Intent Checklist that may be useful: https://example.com/warm-intent-checklist. Would that help?",
-    "casual_peer_dm": "Your point about How manual prospect research drains SDR selling time and how clean data fixes ou resonated. What have you tried so far?",
-    "followup_dm": "Quick bump in case this got buried. Would the resource be useful, or is this not a priority right now?",
-    "status": "New",
-    "batch_slot": "Evening",
-    "connected_at": null,
-    "contacted_at": null,
-    "next_followup_at": null,
-    "icp_id": "default",
-    "created_at": "2026-12-29T18:30:35.005963"
-  },
-  {
-    "id": "lead_f3a515f85bf36413",
-    "name": "Public web author",
-    "handle": "",
-    "headline": "SDRs waste hours on manual prospect research - LinkedIn",
-    "platform": "Web",
-    "profile_url": "//duckduckgo.com/l/?uddg=https%3A%2F%2Fwww.linkedin.com%2Fposts%2Fleadgenguys_b2bsales%2Dsalesprospecting%2Dleadgeneration%2Dactivity%2D7511417239728943104%2DgT%2Ds&amp;rut=1bd6e3fbe78c6746d56ef9110b4aae018f4ac3a25d5547da8dcee553d2940748",
-    "snippet": "Why SDRs waste hours on manual prospect research instead of selling, and how to fix it. *** Most SDRs aren&#x27;t struggling because they lack sales skill.",
-    "intent_signals": [
-      "manual prospect research"
-    ],
-    "competitor_complaint": false,
-    "product_id": "prod_0692ccc145",
-    "lead_magnet_id": "prod_b6da1e5ea0",
-    "warmth_score": 33,
-    "intent_reasons": [
-      "Pain point: manual prospect research"
-    ],
-    "connection_note": "Hi Public web author, saw your post about Why SDRs waste hours on manual prospect research instead of selling, and how to fix it. *** Most SDR. Thought it was a useful perspective and would be glad to connect.",
-    "post_accept_dm": "Thanks for connecting. I saw your post about Why SDRs waste hours on manual prospect research instead of selling, and how to fix it. **. I have a short resource on 10-Minute Warm Intent Checklist that may be useful: https://example.com/warm-intent-checklist. Would that help?",
-    "casual_peer_dm": "Your point about Why SDRs waste hours on manual prospect research instead of selling, and how to resonated. What have you tried so far?",
-    "followup_dm": "Quick bump in case this got buried. Would the resource be useful, or is this not a priority right now?",
-    "status": "New",
-    "batch_slot": "Afternoon",
-    "connected_at": null,
-    "contacted_at": null,
-    "next_followup_at": null,
-    "icp_id": "default",
-    "created_at": "2026-12-29T18:30:34.977770"
-  },
-  {
-    "id": "lead_3b48a7ffbc9102c2",
-    "name": "Public web author",
-    "handle": "",
-    "headline": "Shift from Manual to AI-Powered Prospect Research",
-    "platform": "Web",
-    "profile_url": "//duckduckgo.com/l/?uddg=https%3A%2F%2Fwww.linkedin.com%2Fposts%2Fexpert%2Dpress_stop%2Dwasting%2Dhours%2Don%2Dprospect%2Dresearch%2Dactivity%2D7510606542803550208%2DeD_J&amp;rut=87808cae2edea244e7126a445634d2211ade57ad57ae29dcd7185dbe762ffcba",
-    "snippet": "Manual prospect research can steal hours from the conversations that actually create opportunities. Research is necessary for good outreach. But when every prospect requires hours of manual ...",
-    "intent_signals": [
-      "manual prospect research"
-    ],
-    "competitor_complaint": false,
-    "product_id": "prod_0692ccc145",
-    "lead_magnet_id": "prod_b6da1e5ea0",
-    "warmth_score": 33,
-    "intent_reasons": [
-      "Pain point: manual prospect research"
-    ],
-    "connection_note": "Hi Public web author, saw your post about Manual prospect research can steal hours from the conversations that actually create opportunities. Thought it was a useful perspective and would be glad to connect.",
-    "post_accept_dm": "Thanks for connecting. I saw your post about Manual prospect research can steal hours from the conversations that actually create oppor. I have a short resource on 10-Minute Warm Intent Checklist that may be useful: https://example.com/warm-intent-checklist. Would that help?",
-    "casual_peer_dm": "Your point about Manual prospect research can steal hours from the conversations that actually cr resonated. What have you tried so far?",
-    "followup_dm": "Quick bump in case this got buried. Would the resource be useful, or is this not a priority right now?",
-    "status": "New",
-    "batch_slot": "Morning",
-    "connected_at": null,
-    "contacted_at": null,
-    "next_followup_at": null,
-    "icp_id": "default",
-    "created_at": "2026-12-29T18:30:34.945114"
-  },
-  {
-    "id": "lead_6ed843d5b4e06342",
-    "name": "Public web author",
-    "handle": "",
-    "headline": "R.I.P. manual prospect research. So I built a Claude ... - LinkedIn",
-    "platform": "Web",
-    "profile_url": "//duckduckgo.com/l/?uddg=https%3A%2F%2Fwww.linkedin.com%2Fposts%2Ftaylor%2Dfogg%2D0a1598443_rip%2Dmanual%2Dprospect%2Dresearch%2Dso%2Di%2Dbuilt%2Dactivity%2D7530557422982299648%2D2fpy&amp;rut=80db40abc11a172aaaaedeb6a211144e8072978c1a7602e0bf34025b8697e5d0",
-    "snippet": "R.I.P. manual prospect research. So I built a Claude Prospect Research System that does it for you. Free access 👇 36 Claude skills in 6 stages, from &quot;who should we target?&quot; to &quot;what do we say ...",
-    "intent_signals": [
-      "manual prospect research"
-    ],
-    "competitor_complaint": false,
-    "product_id": "prod_0692ccc145",
-    "lead_magnet_id": "prod_b6da1e5ea0",
-    "warmth_score": 33,
-    "intent_reasons": [
-      "Pain point: manual prospect research"
-    ],
-    "connection_note": "Hi Public web author, saw your post about R.I.P. manual prospect research. So I built a Claude Prospect Research System that does it for you. Thought it was a useful perspective and would be glad to connect.",
-    "post_accept_dm": "Thanks for connecting. I saw your post about R.I.P. manual prospect research. So I built a Claude Prospect Research System that does it. I have a short resource on 10-Minute Warm Intent Checklist that may be useful: https://example.com/warm-intent-checklist. Would that help?",
-    "casual_peer_dm": "Your point about R.I.P. manual prospect research. So I built a Claude Prospect Research System th resonated. What have you tried so far?",
-    "followup_dm": "Quick bump in case this got buried. Would the resource be useful, or is this not a priority right now?",
-    "status": "New",
-    "batch_slot": "Evening",
-    "connected_at": null,
-    "contacted_at": null,
-    "next_followup_at": null,
-    "icp_id": "default",
-    "created_at": "2026-12-29T18:30:34.904845"
-  },
-  {
-    "id": "lead_72993a300dd542bd",
-    "name": "Public web author",
-    "handle": "",
-    "headline": "SDRs waste 60% of time on manual prospect research - LinkedIn",
-    "platform": "Web",
-    "profile_url": "//duckduckgo.com/l/?uddg=https%3A%2F%2Fwww.linkedin.com%2Fposts%2Fleadgenguys_b2bsales%2Dsalesprospecting%2Dleadgeneration%2Dactivity%2D7536784563281330176%2DohEj&amp;rut=deecf2a77b48e2f8a226b2ba064ab4ec66f3a74d1456fc9c4aee29a31e8a411b",
-    "snippet": "Why SDRs spend 60% of their time on manual prospect research instead of closing deals. *** If your SDRs spend three hours a day looking up email addresses, you don&#x27;t have a sales team. You have a ...",
-    "intent_signals": [
-      "manual prospect research"
-    ],
-    "competitor_complaint": false,
-    "product_id": "prod_0692ccc145",
-    "lead_magnet_id": "prod_b6da1e5ea0",
-    "warmth_score": 33,
-    "intent_reasons": [
-      "Pain point: manual prospect research"
-    ],
-    "connection_note": "Hi Public web author, saw your post about Why SDRs spend 60% of their time on manual prospect research instead of closing deals. *** If your S. Thought it was a useful perspective and would be glad to connect.",
-    "post_accept_dm": "Thanks for connecting. I saw your post about Why SDRs spend 60% of their time on manual prospect research instead of closing deals. ***. I have a short resource on 10-Minute Warm Intent Checklist that may be useful: https://example.com/warm-intent-checklist. Would that help?",
-    "casual_peer_dm": "Your point about Why SDRs spend 60% of their time on manual prospect research instead of closing resonated. What have you tried so far?",
-    "followup_dm": "Quick bump in case this got buried. Would the resource be useful, or is this not a priority right now?",
-    "status": "New",
-    "batch_slot": "Afternoon",
-    "connected_at": null,
-    "contacted_at": null,
-    "next_followup_at": null,
-    "icp_id": "default",
-    "created_at": "2026-12-29T18:30:34.875984"
-  },
-  {
-    "id": "lead_b5a12665ecc34b2b",
-    "name": "Public web author",
-    "handle": "",
-    "headline": "Fix SDR Productivity: Eliminate Manual Research - LinkedIn",
-    "platform": "Web",
-    "profile_url": "//duckduckgo.com/l/?uddg=https%3A%2F%2Fwww.linkedin.com%2Fposts%2Fleadgenguys_idea%2Dhow%2Dsdrs%2Dwaste%2Dhours%2Don%2Dmanual%2Dprospect%2Dactivity%2D7519631324350128128%2D9BM9&amp;rut=bc686577a5418d53e24fb38b3038dafddef121ad16f907e57130c9b75ebc7b83",
-    "snippet": "Idea: How SDRs waste hours on manual prospect research and how sales leaders can restore outreach focus. *** If your SDRs spend 3 hours a day digging through LinkedIn and guessing email addresses ...",
-    "intent_signals": [
-      "manual prospect research"
-    ],
-    "competitor_complaint": false,
-    "product_id": "prod_0692ccc145",
-    "lead_magnet_id": "prod_b6da1e5ea0",
-    "warmth_score": 33,
-    "intent_reasons": [
-      "Pain point: manual prospect research"
-    ],
-    "connection_note": "Hi Public web author, saw your post about Idea: How SDRs waste hours on manual prospect research and how sales leaders can restore outreach fo. Thought it was a useful perspective and would be glad to connect.",
-    "post_accept_dm": "Thanks for connecting. I saw your post about Idea: How SDRs waste hours on manual prospect research and how sales leaders can restore o. I have a short resource on 10-Minute Warm Intent Checklist that may be useful: https://example.com/warm-intent-checklist. Would that help?",
-    "casual_peer_dm": "Your point about Idea: How SDRs waste hours on manual prospect research and how sales leaders can resonated. What have you tried so far?",
-    "followup_dm": "Quick bump in case this got buried. Would the resource be useful, or is this not a priority right now?",
-    "status": "New",
-    "batch_slot": "Morning",
-    "connected_at": null,
-    "contacted_at": null,
-    "next_followup_at": null,
-    "icp_id": "default",
-    "created_at": "2026-12-29T18:30:34.844766"
-  },
-  {
-    "id": "lead_c4a98a0d52032c9c",
-    "name": "Public web author",
-    "handle": "",
-    "headline": "Free alternative to MS Office : r/software - Reddit",
-    "platform": "Web",
-    "profile_url": "//duckduckgo.com/l/?uddg=https%3A%2F%2Fwww.reddit.com%2Fr%2Fsoftware%2Fcomments%2Fsb0kow%2Ffree_alternative_to_ms_office%2F&amp;rut=d7efb6819c52df72d4275533b06d247f033a6adb0a5ee801f73f65292cd99070",
-    "snippet": "Hey, folks. I wanted to know what is the current best alternative (free) for MS Office. I installed new windows and I don&#x27;t want to spend money on MS Office. I know I can use it for free online but I want to keep something for offline use just in case. The things I use in MS Office are word, excel and powerpoint. Any alternative which is good on these three fronts would be great. Thanks in ...",
-    "intent_signals": [
-      "alternative to"
-    ],
-    "competitor_complaint": false,
-    "product_id": "prod_0692ccc145",
-    "lead_magnet_id": "prod_b6da1e5ea0",
+    "product_id": "prod_5b08ea9b17",
+    "lead_magnet_id": "prod_d5bfbfe218",
     "warmth_score": 49,
     "intent_reasons": [
-      "Buying intent: alternative to"
+      "Buying intent: anyone recommend"
     ],
-    "connection_note": "Hi Public web author, saw your post about Hey, folks. I wanted to know what is the current best alternative (free) for MS Office. I installed. Thought it was a useful perspective and would be glad to connect.",
-    "post_accept_dm": "Thanks for connecting. I saw your post about Hey, folks. I wanted to know what is the current best alternative (free) for MS Office. I . I have a short resource on 10-Minute Warm Intent Checklist that may be useful: https://example.com/warm-intent-checklist. Would that help?",
-    "casual_peer_dm": "Your point about Hey, folks. I wanted to know what is the current best alternative (free) for MS resonated. What have you tried so far?",
+    "connection_note": "Hi there, I saw your post about Can anyone recommend a good content marketing service. That topic caught my eye. Glad to connect.",
+    "post_accept_dm": "Thanks for connecting. Your post about Can anyone recommend a good content marketing service stood out. I have a short resource, 10-Minute Warm Intent Checklist, that may help: https://example.com/warm-intent-checklist. Would that be useful?",
+    "casual_peer_dm": "Your point about Can anyone recommend a good content marketing service resonated. What have you tried so far?",
     "followup_dm": "Quick bump in case this got buried. Would the resource be useful, or is this not a priority right now?",
     "status": "New",
     "batch_slot": "Evening",
@@ -808,89 +537,269 @@
     "contacted_at": null,
     "next_followup_at": null,
     "icp_id": "default",
-    "created_at": "2026-12-29T18:30:34.822104"
+    "created_at": "2027-01-01T23:19:59.968826"
   },
   {
-    "id": "lead_032d3d2660a682be",
-    "name": "Public web author",
+    "id": "lead_a2bcd0c15dc43de4",
+    "name": "there",
+    "handle": "",
+    "headline": "Is anyone currently shopping around for marketing automation ... - Reddit",
+    "platform": "Web",
+    "profile_url": "//duckduckgo.com/l/?uddg=https%3A%2F%2Fwww.reddit.com%2Fr%2Fmarketing%2Fcomments%2F1p73fh%2Fis_anyone_currently_shopping_around_for_marketing%2F&amp;rut=50bf76cab8246bc73ff7e5e9efca1bd1882bc0594e33aa0d730d474d4183102f",
+    "snippet": "None of the plans seem to really work: we're a small B2B company with a lot of contacts. HubSpot's startup costs are astronomical, but Marketo looks too huge and too complicated for us. Note: We have 3 sales people, 1 customer relations person, and 1  marketing  person (me). Can  anyone recommend  good  marketing  automation that can grow with your ...",
+    "intent_signals": [
+      "anyone recommend"
+    ],
+    "competitor_complaint": false,
+    "product_id": "prod_5b08ea9b17",
+    "lead_magnet_id": "prod_d5bfbfe218",
+    "warmth_score": 49,
+    "intent_reasons": [
+      "Buying intent: anyone recommend"
+    ],
+    "connection_note": "Hi there, I saw your post about Can anyone recommend good marketing automation that can grow with your. That topic caught my eye. Glad to connect.",
+    "post_accept_dm": "Thanks for connecting. Your post about Can anyone recommend good marketing automation that can grow with your stood out. I have a short resource, 10-Minute Warm Intent Checklist, that may help: https://example.com/warm-intent-checklist. Would that be useful?",
+    "casual_peer_dm": "Your point about Can anyone recommend good marketing automation that can grow with your resonated. What have you tried so far?",
+    "followup_dm": "Quick bump in case this got buried. Would the resource be useful, or is this not a priority right now?",
+    "status": "New",
+    "batch_slot": "Afternoon",
+    "connected_at": null,
+    "contacted_at": null,
+    "next_followup_at": null,
+    "icp_id": "default",
+    "created_at": "2027-01-01T23:19:59.963329"
+  },
+  {
+    "id": "lead_b7340f5d5ec17782",
+    "name": "there",
+    "handle": "",
+    "headline": "Can anyone recommend me useful online marketing tools?",
+    "platform": "Web",
+    "profile_url": "//duckduckgo.com/l/?uddg=https%3A%2F%2Fwww.reddit.com%2Fr%2Fdigital_marketing%2Fcomments%2Fjrejur%2Fcan_anyone_recommend_me_useful_online_marketing%2F&amp;rut=de716299fc865c6c0953ca97f0edc34263ce19bcad9fe74b8b11fee4ddbefc89",
+    "snippet": "173K subscribers in the digital_marketing community. For digital  marketing  news, best practices, strategy, and learning.",
+    "intent_signals": [
+      "anyone recommend"
+    ],
+    "competitor_complaint": false,
+    "product_id": "prod_5b08ea9b17",
+    "lead_magnet_id": "prod_d5bfbfe218",
+    "warmth_score": 49,
+    "intent_reasons": [
+      "Buying intent: anyone recommend"
+    ],
+    "connection_note": "Hi there, I saw your post about 173K subscribers in the digital_marketing community. That topic caught my eye. Glad to connect.",
+    "post_accept_dm": "Thanks for connecting. Your post about 173K subscribers in the digital_marketing community stood out. I have a short resource, 10-Minute Warm Intent Checklist, that may help: https://example.com/warm-intent-checklist. Would that be useful?",
+    "casual_peer_dm": "Your point about 173K subscribers in the digital_marketing community resonated. What have you tried so far?",
+    "followup_dm": "Quick bump in case this got buried. Would the resource be useful, or is this not a priority right now?",
+    "status": "New",
+    "batch_slot": "Morning",
+    "connected_at": null,
+    "contacted_at": null,
+    "next_followup_at": null,
+    "icp_id": "default",
+    "created_at": "2027-01-01T23:19:59.957399"
+  },
+  {
+    "id": "lead_d68760e41b2d9e61",
+    "name": "there",
+    "handle": "",
+    "headline": "Can anyone recommend some good marketing documentaries ? have ... - Reddit",
+    "platform": "Web",
+    "profile_url": "//duckduckgo.com/l/?uddg=https%3A%2F%2Fwww.reddit.com%2Fr%2Fmarketing%2Fcomments%2Fiugl69%2Fcan_anyone_recommend_some_good_marketing%2F&amp;rut=33efc93839c9d8ece8d3c71ef90bb36c7bc2ffff189c6d19d3ca4cb84cb88161",
+    "snippet": "For  marketing  communications + advertising industry professionals to discuss and ask questions related to  marketing  strategy, media planning, digital, social, search, campaigns, data science, email, user experience, content, copywriting, segmentation, attribution, data visualization, testing, optimization, and martech.",
+    "intent_signals": [
+      "anyone recommend"
+    ],
+    "competitor_complaint": false,
+    "product_id": "prod_5b08ea9b17",
+    "lead_magnet_id": "prod_d5bfbfe218",
+    "warmth_score": 49,
+    "intent_reasons": [
+      "Buying intent: anyone recommend"
+    ],
+    "connection_note": "Hi there, I saw your post about marketing communications + advertising industry professionals to discuss and ask questions related. That topic caught my eye. Glad to connect.",
+    "post_accept_dm": "Thanks for connecting. Your post about marketing communications + advertising industry professionals to discuss and ask questions related stood out. I have a short resource, 10-Minute Warm Intent Checklist, that may help: https://example.com/warm-intent-checklist. Would that be useful?",
+    "casual_peer_dm": "Your point about marketing communications + advertising industry professionals to discuss and ask resonated. What have you tried so far?",
+    "followup_dm": "Quick bump in case this got buried. Would the resource be useful, or is this not a priority right now?",
+    "status": "New",
+    "batch_slot": "Evening",
+    "connected_at": null,
+    "contacted_at": null,
+    "next_followup_at": null,
+    "icp_id": "default",
+    "created_at": "2027-01-01T23:19:59.953244"
+  },
+  {
+    "id": "lead_ea4d0d3607cf8c65",
+    "name": "there",
+    "handle": "",
+    "headline": "Can anyone recommend a marketing agency who specialise in ... - Reddit",
+    "platform": "Web",
+    "profile_url": "//duckduckgo.com/l/?uddg=https%3A%2F%2Fwww.reddit.com%2Fr%2FDigitalMarketing%2Fcomments%2F107050q%2Fcan_anyone_recommend_a_marketing_agency_who%2F&amp;rut=bd49c69b92367a11bf1d479e59fdaf6dbc75a5889e9232f73d31d79057ad6024",
+    "snippet": "Can  anyone recommend  a  marketing  agency who specialise in selling online courses? I have an online course doing between $5k-10kp/m, and would like to scale with professional help. Problem is, every man and his dog claim to be digital  marketing  experts for online courses, and most of them aren't (or if they do, they're far from industry-leading).",
+    "intent_signals": [
+      "anyone recommend"
+    ],
+    "competitor_complaint": false,
+    "product_id": "prod_5b08ea9b17",
+    "lead_magnet_id": "prod_d5bfbfe218",
+    "warmth_score": 49,
+    "intent_reasons": [
+      "Buying intent: anyone recommend"
+    ],
+    "connection_note": "Hi there, I saw your post about Can anyone recommend a marketing agency who specialise in selling online courses. That topic caught my eye. Glad to connect.",
+    "post_accept_dm": "Thanks for connecting. Your post about Can anyone recommend a marketing agency who specialise in selling online courses stood out. I have a short resource, 10-Minute Warm Intent Checklist, that may help: https://example.com/warm-intent-checklist. Would that be useful?",
+    "casual_peer_dm": "Your point about Can anyone recommend a marketing agency who specialise in selling online courses resonated. What have you tried so far?",
+    "followup_dm": "Quick bump in case this got buried. Would the resource be useful, or is this not a priority right now?",
+    "status": "New",
+    "batch_slot": "Afternoon",
+    "connected_at": null,
+    "contacted_at": null,
+    "next_followup_at": null,
+    "icp_id": "default",
+    "created_at": "2027-01-01T23:19:59.947951"
+  },
+  {
+    "id": "lead_f6edcceb44d4d06e",
+    "name": "there",
+    "handle": "",
+    "headline": "Can anyone recommend a good subreddit/forum exclusively for sharing ...",
+    "platform": "Web",
+    "profile_url": "//duckduckgo.com/l/?uddg=https%3A%2F%2Fwww.reddit.com%2Fr%2Fmarketing%2Fcomments%2Fkqxuyn%2Fcan_anyone_recommend_a_good_subredditforum%2F&amp;rut=0db776c015ce2727845c4a2c7afdeef5861fe64c1424867841dea9bcbca51c57",
+    "snippet": "For  marketing  communications + advertising industry professionals to discuss and ask questions related to  marketing  strategy, media planning, digital, social, search, campaigns, data science, email, user experience, content, copywriting, segmentation, attribution, data visualization, testing, optimization, and martech.",
+    "intent_signals": [
+      "anyone recommend"
+    ],
+    "competitor_complaint": false,
+    "product_id": "prod_5b08ea9b17",
+    "lead_magnet_id": "prod_d5bfbfe218",
+    "warmth_score": 49,
+    "intent_reasons": [
+      "Buying intent: anyone recommend"
+    ],
+    "connection_note": "Hi there, I saw your post about marketing communications + advertising industry professionals to discuss and ask questions related. That topic caught my eye. Glad to connect.",
+    "post_accept_dm": "Thanks for connecting. Your post about marketing communications + advertising industry professionals to discuss and ask questions related stood out. I have a short resource, 10-Minute Warm Intent Checklist, that may help: https://example.com/warm-intent-checklist. Would that be useful?",
+    "casual_peer_dm": "Your point about marketing communications + advertising industry professionals to discuss and ask resonated. What have you tried so far?",
+    "followup_dm": "Quick bump in case this got buried. Would the resource be useful, or is this not a priority right now?",
+    "status": "New",
+    "batch_slot": "Morning",
+    "connected_at": null,
+    "contacted_at": null,
+    "next_followup_at": null,
+    "icp_id": "default",
+    "created_at": "2027-01-01T23:19:59.941861"
+  },
+  {
+    "id": "lead_ba02feb29a43fb87",
+    "name": "there",
+    "handle": "",
+    "headline": "Can anyone recommend a marketing agency who specialise in ... - Reddit",
+    "platform": "Web",
+    "profile_url": "//duckduckgo.com/l/?uddg=https%3A%2F%2Fwww.reddit.com%2Fr%2Fdigital_marketing%2Fcomments%2F10705s3%2Fcan_anyone_recommend_a_marketing_agency_who%2F&amp;rut=0ce96f33b2e9ce7dc4db417e152adb6ad8097e8233aeed612894b908fa179876",
+    "snippet": "For  marketing  communications + advertising industry professionals to discuss and ask questions related to  marketing  strategy, media planning, digital, social, search, campaigns, data science, email, user experience, content, copywriting, segmentation, attribution, data visualization, testing, optimization, and martech.",
+    "intent_signals": [
+      "anyone recommend"
+    ],
+    "competitor_complaint": false,
+    "product_id": "prod_5b08ea9b17",
+    "lead_magnet_id": "prod_d5bfbfe218",
+    "warmth_score": 49,
+    "intent_reasons": [
+      "Buying intent: anyone recommend"
+    ],
+    "connection_note": "Hi there, I saw your post about marketing communications + advertising industry professionals to discuss and ask questions related. That topic caught my eye. Glad to connect.",
+    "post_accept_dm": "Thanks for connecting. Your post about marketing communications + advertising industry professionals to discuss and ask questions related stood out. I have a short resource, 10-Minute Warm Intent Checklist, that may help: https://example.com/warm-intent-checklist. Would that be useful?",
+    "casual_peer_dm": "Your point about marketing communications + advertising industry professionals to discuss and ask resonated. What have you tried so far?",
+    "followup_dm": "Quick bump in case this got buried. Would the resource be useful, or is this not a priority right now?",
+    "status": "New",
+    "batch_slot": "Evening",
+    "connected_at": null,
+    "contacted_at": null,
+    "next_followup_at": null,
+    "icp_id": "default",
+    "created_at": "2027-01-01T23:19:59.936707"
+  },
+  {
+    "id": "lead_4f376d997091b586",
+    "name": "there",
+    "handle": "",
+    "headline": "Anyone recommend any good marketing company? : r/msp - Reddit",
+    "platform": "Web",
+    "profile_url": "//duckduckgo.com/l/?uddg=https%3A%2F%2Fwww.reddit.com%2Fr%2Fmsp%2Fcomments%2Fl0bxqw%2Fanyone_recommend_any_good_marketing_company%2F&amp;rut=402fe109066d6ef01dbbe75046ec58ef92ee0f82fcf211811ccf0462635ceb0b",
+    "snippet": "To explain further, we create a fair and frictionless relationship between buyers and sellers. Each campaign we create is personalized to our clients needs and we tie in multiple  marketing  strategies to create the desired result. We're constantly coming up with new ways to reach the right audience and mold to the digital market.",
+    "intent_signals": [
+      "anyone recommend"
+    ],
+    "competitor_complaint": false,
+    "product_id": "prod_5b08ea9b17",
+    "lead_magnet_id": "prod_d5bfbfe218",
+    "warmth_score": 49,
+    "intent_reasons": [
+      "Buying intent: anyone recommend"
+    ],
+    "connection_note": "Hi there, I saw your post about To explain further, we create a fair and frictionless relationship between buyers. That topic caught my eye. Glad to connect.",
+    "post_accept_dm": "Thanks for connecting. Your post about To explain further, we create a fair and frictionless relationship between buyers stood out. I have a short resource, 10-Minute Warm Intent Checklist, that may help: https://example.com/warm-intent-checklist. Would that be useful?",
+    "casual_peer_dm": "Your point about To explain further, we create a fair and frictionless relationship between buyer resonated. What have you tried so far?",
+    "followup_dm": "Quick bump in case this got buried. Would the resource be useful, or is this not a priority right now?",
+    "status": "New",
+    "batch_slot": "Afternoon",
+    "connected_at": null,
+    "contacted_at": null,
+    "next_followup_at": null,
+    "icp_id": "default",
+    "created_at": "2027-01-01T23:19:59.931571"
+  },
+  {
+    "id": "lead_094fdb041266b65c",
+    "name": "there",
     "handle": "",
     "headline": "The Best Completely Free Software Alternatives for Students ... - Reddit",
     "platform": "Web",
-    "profile_url": "//duckduckgo.com/l/?uddg=https%3A%2F%2Fwww.reddit.com%2Fr%2Fgeek%2Fcomments%2Fbd1pxa%2Fthe_best_completely_free_software_alternatives%2F&amp;rut=80f6f17e6e810c6794b925a84e55037d9e6d75afc3cfca823600886398cdd386",
-    "snippet": "I would argue that the best free alternative to MATLAB for numerical computing is Python.",
+    "profile_url": "//duckduckgo.com/l/?uddg=https%3A%2F%2Fwww.reddit.com%2Fr%2Fgeek%2Fcomments%2Fbd1pxa%2Fthe_best_completely_free_software_alternatives%2F&amp;rut=4c5730ff33ab7f5259f4608d8c2c7b3749243f3402073725ce56465ef7352360",
+    "snippet": "I would argue that the best free  alternative to  MATLAB for numerical computing is Python.",
     "intent_signals": [
       "alternative to"
     ],
     "competitor_complaint": false,
-    "product_id": "prod_0692ccc145",
-    "lead_magnet_id": "prod_b6da1e5ea0",
+    "product_id": "prod_5b08ea9b17",
+    "lead_magnet_id": "prod_d5bfbfe218",
     "warmth_score": 49,
     "intent_reasons": [
       "Buying intent: alternative to"
     ],
-    "connection_note": "Hi Public web author, saw your post about I would argue that the best free alternative to MATLAB for numerical computing is Python. Thought it was a useful perspective and would be glad to connect.",
-    "post_accept_dm": "Thanks for connecting. I saw your post about I would argue that the best free alternative to MATLAB for numerical computing is Python. I have a short resource on 10-Minute Warm Intent Checklist that may be useful: https://example.com/warm-intent-checklist. Would that help?",
-    "casual_peer_dm": "Your point about I would argue that the best free alternative to MATLAB for numerical computing i resonated. What have you tried so far?",
+    "connection_note": "Hi there, I saw your post about I would argue that the best free alternative to MATLAB for numerical. That topic caught my eye. Glad to connect.",
+    "post_accept_dm": "Thanks for connecting. Your post about I would argue that the best free alternative to MATLAB for numerical stood out. I have a short resource, 10-Minute Warm Intent Checklist, that may help: https://example.com/warm-intent-checklist. Would that be useful?",
+    "casual_peer_dm": "Your point about I would argue that the best free alternative to MATLAB for numerical resonated. What have you tried so far?",
     "followup_dm": "Quick bump in case this got buried. Would the resource be useful, or is this not a priority right now?",
     "status": "New",
-    "batch_slot": "Afternoon",
+    "batch_slot": "Morning",
     "connected_at": null,
     "contacted_at": null,
     "next_followup_at": null,
     "icp_id": "default",
-    "created_at": "2026-12-29T18:30:34.790082"
+    "created_at": "2027-01-01T23:19:59.926020"
   },
   {
-    "id": "lead_2b59b5f28c7d70af",
-    "name": "Public web author",
+    "id": "lead_8723f11276cf9d18",
+    "name": "there",
     "handle": "",
     "headline": "What software should I use as an alternative to Microsoft OneNote?",
     "platform": "Web",
-    "profile_url": "//duckduckgo.com/l/?uddg=https%3A%2F%2Fwww.reddit.com%2Fr%2Fsoftware%2Fcomments%2F18c94k8%2Fwhat_software_should_i_use_as_an_alternative_to%2F&amp;rut=966707e43131fc97106621a3775272ae97c9c1cb061a4119441572ea2edb4bcf",
-    "snippet": "I currently use OneNote because it&#x27;s the only program I can use on my work computer that can sync what I write down to my other devices. So, if I write down a reminder on OneNote on my work computer, when I get home from work, I&#x27;ll see that same note on my personal home computer as well. OneNote can also sync the notes I write down on my phone. (I have an Android phone, a Windows work computer ...",
+    "profile_url": "//duckduckgo.com/l/?uddg=https%3A%2F%2Fwww.reddit.com%2Fr%2Fsoftware%2Fcomments%2F18c94k8%2Fwhat_software_should_i_use_as_an_alternative_to%2F&amp;rut=b81fbe0af93a0c584a99d2b2c9fcd5362dafc02b3de65cc51e008022f6b8dd34",
+    "snippet": "I currently use OneNote because it's the only program I can use on my work computer that can sync what I write down to my other devices. So, if I write down a reminder on OneNote on my work computer, when I get home from work, I'll see that same note on my personal home computer as well. OneNote can also sync the notes I write down on my phone. (I have an Android phone, a Windows work computer ...",
     "intent_signals": [
       "alternative to"
     ],
     "competitor_complaint": false,
-    "product_id": "prod_0692ccc145",
+    "product_id": "prod_5b08ea9b17",
     "lead_magnet_id": null,
     "warmth_score": 49,
     "intent_reasons": [
       "Buying intent: alternative to"
     ],
-    "connection_note": "Hi Public web author, saw your post about I currently use OneNote because it&#x27;s the only program I can use on my work computer that can sy. Thought it was a useful perspective and would be glad to connect.",
-    "post_accept_dm": "Thanks for connecting. I saw your post about I currently use OneNote because it&#x27;s the only program I can use on my work computer t. I have a short resource on IntentScout AI Warm Intent Engine that may be useful: https://example.com/intentscout. Would that help?",
-    "casual_peer_dm": "Your point about I currently use OneNote because it&#x27;s the only program I can use on my work resonated. What have you tried so far?",
-    "followup_dm": "Quick bump in case this got buried. Would the resource be useful, or is this not a priority right now?",
-    "status": "New",
-    "batch_slot": "Morning",
-    "connected_at": null,
-    "contacted_at": null,
-    "next_followup_at": null,
-    "icp_id": "default",
-    "created_at": "2026-12-29T18:30:34.771448"
-  },
-  {
-    "id": "lead_62f9836c6d9fb6f3",
-    "name": "Public web author",
-    "handle": "",
-    "headline": "Free alternatives to paid software : r/coolguides - Reddit",
-    "platform": "Web",
-    "profile_url": "//duckduckgo.com/l/?uddg=https%3A%2F%2Fwww.reddit.com%2Fr%2Fcoolguides%2Fcomments%2Fpoc9mi%2Ffree_alternatives_to_paid_software%2F&amp;rut=d0dfb244afbad38c1c8ffd80bbe1c3674a319ce1c8b5fff806415f5e35c33cb0",
-    "snippet": "Krita is a great alternative to Photoshop if you&#x27;re using it for digital art/drawing.",
-    "intent_signals": [
-      "alternative to"
-    ],
-    "competitor_complaint": false,
-    "product_id": "prod_0692ccc145",
-    "lead_magnet_id": "prod_b6da1e5ea0",
-    "warmth_score": 49,
-    "intent_reasons": [
-      "Buying intent: alternative to"
-    ],
-    "connection_note": "Hi Public web author, saw your post about Krita is a great alternative to Photoshop if you&#x27;re using it for digital art/drawing. Thought it was a useful perspective and would be glad to connect.",
-    "post_accept_dm": "Thanks for connecting. I saw your post about Krita is a great alternative to Photoshop if you&#x27;re using it for digital art/drawing. I have a short resource on 10-Minute Warm Intent Checklist that may be useful: https://example.com/warm-intent-checklist. Would that help?",
-    "casual_peer_dm": "Your point about Krita is a great alternative to Photoshop if you&#x27;re using it for digital ar resonated. What have you tried so far?",
+    "connection_note": "Hi there, I saw your post about I currently use OneNote because it's the only program I can use. That topic caught my eye. Glad to connect.",
+    "post_accept_dm": "Thanks for connecting. Your post about I currently use OneNote because it's the only program I can use stood out. I have a short resource, IntentScout AI Warm Intent Engine, that may help: https://example.com/intentscout. Would that be useful?",
+    "casual_peer_dm": "Your point about I currently use OneNote because it's the only program I can use resonated. What have you tried so far?",
     "followup_dm": "Quick bump in case this got buried. Would the resource be useful, or is this not a priority right now?",
     "status": "New",
     "batch_slot": "Evening",
@@ -898,29 +807,29 @@
     "contacted_at": null,
     "next_followup_at": null,
     "icp_id": "default",
-    "created_at": "2026-12-29T18:30:34.745124"
+    "created_at": "2027-01-01T23:19:59.921872"
   },
   {
-    "id": "lead_c010f312b2636df9",
-    "name": "Public web author",
+    "id": "lead_cf3c5cb80f8e896f",
+    "name": "there",
     "handle": "",
-    "headline": "What are some good websites to find software? (Preferably open ... - Reddit",
+    "headline": "what software that's alternative to the microsoft office apps ... - Reddit",
     "platform": "Web",
-    "profile_url": "//duckduckgo.com/l/?uddg=https%3A%2F%2Fwww.reddit.com%2Fr%2Fsoftware%2Fcomments%2Fiejy35%2Fwhat_are_some_good_websites_to_find_software%2F&amp;rut=13b21c14fdc0761ea0427942ce98f1ce0bd6ad06507b0df7932a1f60c96abd65",
-    "snippet": "Free alternative to Software X Open source alternative to Software Y Or just find some new cool software trending",
+    "profile_url": "//duckduckgo.com/l/?uddg=https%3A%2F%2Fwww.reddit.com%2Fr%2Fsoftware%2Fcomments%2Fpfm6rz%2Fwhat_software_thats_alternative_to_the_microsoft%2F&amp;rut=08f55aab276231594fd8c51ef3473fe2a7c716ca8810325c5b5c8f1a03862af6",
+    "snippet": "what  software  that's  alternative to  the microsoft office apps that's absolutely free?",
     "intent_signals": [
       "alternative to"
     ],
     "competitor_complaint": false,
-    "product_id": "prod_0692ccc145",
-    "lead_magnet_id": "prod_b6da1e5ea0",
+    "product_id": "prod_5b08ea9b17",
+    "lead_magnet_id": null,
     "warmth_score": 49,
     "intent_reasons": [
       "Buying intent: alternative to"
     ],
-    "connection_note": "Hi Public web author, saw your post about Free alternative to Software X Open source alternative to Software Y Or just find some new cool soft. Thought it was a useful perspective and would be glad to connect.",
-    "post_accept_dm": "Thanks for connecting. I saw your post about Free alternative to Software X Open source alternative to Software Y Or just find some new. I have a short resource on 10-Minute Warm Intent Checklist that may be useful: https://example.com/warm-intent-checklist. Would that help?",
-    "casual_peer_dm": "Your point about Free alternative to Software X Open source alternative to Software Y Or just fin resonated. What have you tried so far?",
+    "connection_note": "Hi there, I saw your post about what software that's alternative to the microsoft office apps that's absolutely free. That topic caught my eye. Glad to connect.",
+    "post_accept_dm": "Thanks for connecting. Your post about what software that's alternative to the microsoft office apps that's absolutely free stood out. I have a short resource, IntentScout AI Warm Intent Engine, that may help: https://example.com/intentscout. Would that be useful?",
+    "casual_peer_dm": "Your point about what software that's alternative to the microsoft office apps that's absolutely resonated. What have you tried so far?",
     "followup_dm": "Quick bump in case this got buried. Would the resource be useful, or is this not a priority right now?",
     "status": "New",
     "batch_slot": "Afternoon",
@@ -928,28 +837,28 @@
     "contacted_at": null,
     "next_followup_at": null,
     "icp_id": "default",
-    "created_at": "2026-12-29T18:30:34.720624"
+    "created_at": "2027-01-01T23:19:59.916204"
   },
   {
-    "id": "lead_ce41ed1c8a7f6df3",
-    "name": "Public web author",
+    "id": "lead_6e3df9602b18886e",
+    "name": "there",
     "handle": "",
     "headline": "A curated list of free and open source alternatives to proprietary ...",
     "platform": "Web",
-    "profile_url": "//duckduckgo.com/l/?uddg=https%3A%2F%2Fwww.reddit.com%2Fr%2Fprivacy%2Fcomments%2Fgxzoll%2Fa_curated_list_of_free_and_open_source%2F&amp;rut=c528e62c1bdbe78ba37806989dfecc9d1be8199f270b0590b2d266b25f38deb5",
-    "snippet": "Miscellaneous services Nextcloud Alternative to Google Drive/Dropbox — Nextcloud is a suite of client-server software for creating and using file hosting services. Nextcloud is free and open-source, which means that anyone is allowed to install and operate it on their own private server devices.",
+    "profile_url": "//duckduckgo.com/l/?uddg=https%3A%2F%2Fwww.reddit.com%2Fr%2Fprivacy%2Fcomments%2Fgxzoll%2Fa_curated_list_of_free_and_open_source%2F&amp;rut=23a28c0164e8221fd55962980f74d794aa92ba870cb102ad3d748d0207a9e4a6",
+    "snippet": "Miscellaneous services Nextcloud  Alternative to  Google Drive/Dropbox — Nextcloud is a suite of client-server  software  for creating and using file hosting services. Nextcloud is free and open-source, which means that anyone is allowed to install and operate it on their own private server devices.",
     "intent_signals": [
       "alternative to"
     ],
     "competitor_complaint": false,
-    "product_id": "prod_0692ccc145",
-    "lead_magnet_id": "prod_b6da1e5ea0",
+    "product_id": "prod_5b08ea9b17",
+    "lead_magnet_id": "prod_d5bfbfe218",
     "warmth_score": 49,
     "intent_reasons": [
       "Buying intent: alternative to"
     ],
-    "connection_note": "Hi Public web author, saw your post about Miscellaneous services Nextcloud Alternative to Google Drive/Dropbox — Nextcloud is a suite of clien. Thought it was a useful perspective and would be glad to connect.",
-    "post_accept_dm": "Thanks for connecting. I saw your post about Miscellaneous services Nextcloud Alternative to Google Drive/Dropbox — Nextcloud is a suit. I have a short resource on 10-Minute Warm Intent Checklist that may be useful: https://example.com/warm-intent-checklist. Would that help?",
+    "connection_note": "Hi there, I saw your post about Miscellaneous services Nextcloud Alternative to Google Drive/Dropbox — Nextcloud is a suite. That topic caught my eye. Glad to connect.",
+    "post_accept_dm": "Thanks for connecting. Your post about Miscellaneous services Nextcloud Alternative to Google Drive/Dropbox — Nextcloud is a suite stood out. I have a short resource, 10-Minute Warm Intent Checklist, that may help: https://example.com/warm-intent-checklist. Would that be useful?",
     "casual_peer_dm": "Your point about Miscellaneous services Nextcloud Alternative to Google Drive/Dropbox — Nextcloud resonated. What have you tried so far?",
     "followup_dm": "Quick bump in case this got buried. Would the resource be useful, or is this not a priority right now?",
     "status": "New",
@@ -958,29 +867,29 @@
     "contacted_at": null,
     "next_followup_at": null,
     "icp_id": "default",
-    "created_at": "2026-12-29T18:30:34.697421"
+    "created_at": "2027-01-01T23:19:59.912416"
   },
   {
-    "id": "lead_d023722a2abb0a98",
-    "name": "Public web author",
+    "id": "lead_41511ed79ca83de4",
+    "name": "there",
     "handle": "",
-    "headline": "A curated list of mostly free and open source alternatives to ... - Reddit",
+    "headline": "Free alternatives to paid software : r/coolguides - Reddit",
     "platform": "Web",
-    "profile_url": "//duckduckgo.com/l/?uddg=https%3A%2F%2Fwww.reddit.com%2Fr%2Fopensource%2Fcomments%2Fgxac4h%2Fa_curated_list_of_mostly_free_and_open_source%2F&amp;rut=d63ebcf1e1139c0f1fcaee05365307ba6b06744403a9572315fb747629bf195c",
-    "snippet": "LibreOffice: alternative to Microsoft office and Google Docs - an office suite that even offers some features that proprietary software doesn&#x27;t, such as pdf document editing and a program specifically designed to write complex math equations.",
+    "profile_url": "//duckduckgo.com/l/?uddg=https%3A%2F%2Fwww.reddit.com%2Fr%2Fcoolguides%2Fcomments%2Fpoc9mi%2Ffree_alternatives_to_paid_software%2F&amp;rut=904aad4594a077db04ac3c80cc4d56d9f56f2ae653c4f5cdeee119dbb6899bb8",
+    "snippet": "Krita is a great  alternative to  Photoshop if you're using it for digital art/drawing.",
     "intent_signals": [
       "alternative to"
     ],
     "competitor_complaint": false,
-    "product_id": "prod_0692ccc145",
-    "lead_magnet_id": "prod_b6da1e5ea0",
+    "product_id": "prod_5b08ea9b17",
+    "lead_magnet_id": "prod_d5bfbfe218",
     "warmth_score": 49,
     "intent_reasons": [
       "Buying intent: alternative to"
     ],
-    "connection_note": "Hi Public web author, saw your post about LibreOffice: alternative to Microsoft office and Google Docs - an office suite that even offers some. Thought it was a useful perspective and would be glad to connect.",
-    "post_accept_dm": "Thanks for connecting. I saw your post about LibreOffice: alternative to Microsoft office and Google Docs - an office suite that even o. I have a short resource on 10-Minute Warm Intent Checklist that may be useful: https://example.com/warm-intent-checklist. Would that help?",
-    "casual_peer_dm": "Your point about LibreOffice: alternative to Microsoft office and Google Docs - an office suite t resonated. What have you tried so far?",
+    "connection_note": "Hi there, I saw your post about Krita is a great alternative to Photoshop if you're using it for. That topic caught my eye. Glad to connect.",
+    "post_accept_dm": "Thanks for connecting. Your post about Krita is a great alternative to Photoshop if you're using it for stood out. I have a short resource, 10-Minute Warm Intent Checklist, that may help: https://example.com/warm-intent-checklist. Would that be useful?",
+    "casual_peer_dm": "Your point about Krita is a great alternative to Photoshop if you're using it for resonated. What have you tried so far?",
     "followup_dm": "Quick bump in case this got buried. Would the resource be useful, or is this not a priority right now?",
     "status": "New",
     "batch_slot": "Evening",
@@ -988,29 +897,29 @@
     "contacted_at": null,
     "next_followup_at": null,
     "icp_id": "default",
-    "created_at": "2026-12-29T18:30:34.653813"
+    "created_at": "2027-01-01T23:19:59.906780"
   },
   {
-    "id": "lead_9aafb23248840270",
-    "name": "Public web author",
+    "id": "lead_6650844d3ebcc870",
+    "name": "there",
     "handle": "",
-    "headline": "#recruitment #water #agriculture #environment | Sarah Jones",
+    "headline": "A curated list of mostly free and open source alternatives to ... - Reddit",
     "platform": "Web",
-    "profile_url": "//duckduckgo.com/l/?uddg=https%3A%2F%2Fes.linkedin.com%2Fposts%2Fsarah%2Djones%2D796624109_recruitment%2Dwater%2Dagriculture%2Dactivity%2D7048462856761085954%2DAl3L&amp;rut=a689624e076d7f8983b9c04971cddc1092031b5cc664057d8c2c16882a4a3a5b",
-    "snippet": "We&#x27;re looking for an experienced consultant (based in the Ballarat, Bendigo or Geelong regions) to grow our Victorian business. Know anyone? #recruitment #water #agriculture #environment",
+    "profile_url": "//duckduckgo.com/l/?uddg=https%3A%2F%2Fwww.reddit.com%2Fr%2Fopensource%2Fcomments%2Fgxac4h%2Fa_curated_list_of_mostly_free_and_open_source%2F&amp;rut=fac32f46d813e3bac544fec11acdbe2a162b8e7ca1d8b23162132cc8446b9cfa",
+    "snippet": "LibreOffice:  alternative to  Microsoft office and Google Docs - an office suite that even offers some features that proprietary  software  doesn't, such as pdf document editing and a program specifically designed to write complex math equations.",
     "intent_signals": [
-      "looking for"
+      "alternative to"
     ],
     "competitor_complaint": false,
-    "product_id": "prod_0692ccc145",
-    "lead_magnet_id": "prod_b6da1e5ea0",
+    "product_id": "prod_5b08ea9b17",
+    "lead_magnet_id": "prod_d5bfbfe218",
     "warmth_score": 49,
     "intent_reasons": [
-      "Buying intent: looking for"
+      "Buying intent: alternative to"
     ],
-    "connection_note": "Hi Public web author, saw your post about We&#x27;re looking for an experienced consultant (based in the Ballarat, Bendigo or Geelong regions). Thought it was a useful perspective and would be glad to connect.",
-    "post_accept_dm": "Thanks for connecting. I saw your post about We&#x27;re looking for an experienced consultant (based in the Ballarat, Bendigo or Geelon. I have a short resource on 10-Minute Warm Intent Checklist that may be useful: https://example.com/warm-intent-checklist. Would that help?",
-    "casual_peer_dm": "Your point about We&#x27;re looking for an experienced consultant (based in the Ballarat, Bendigo resonated. What have you tried so far?",
+    "connection_note": "Hi there, I saw your post about LibreOffice: alternative to Microsoft office and Google Docs - an office suite. That topic caught my eye. Glad to connect.",
+    "post_accept_dm": "Thanks for connecting. Your post about LibreOffice: alternative to Microsoft office and Google Docs - an office suite stood out. I have a short resource, 10-Minute Warm Intent Checklist, that may help: https://example.com/warm-intent-checklist. Would that be useful?",
+    "casual_peer_dm": "Your point about LibreOffice: alternative to Microsoft office and Google Docs - an office suite resonated. What have you tried so far?",
     "followup_dm": "Quick bump in case this got buried. Would the resource be useful, or is this not a priority right now?",
     "status": "New",
     "batch_slot": "Afternoon",
@@ -1018,29 +927,29 @@
     "contacted_at": null,
     "next_followup_at": null,
     "icp_id": "default",
-    "created_at": "2026-12-29T18:30:34.616919"
+    "created_at": "2027-01-01T23:19:59.902519"
   },
   {
-    "id": "lead_6ffacf666bdee88a",
-    "name": "Public web author",
+    "id": "lead_27bcb8525a7c32a0",
+    "name": "there",
     "handle": "",
-    "headline": "ToR Health and Sanitation Needs Assessment Consultant | Tina Jung",
+    "headline": "What are some good websites to find software? (Preferably open ... - Reddit",
     "platform": "Web",
-    "profile_url": "//duckduckgo.com/l/?uddg=https%3A%2F%2Flr.linkedin.com%2Fposts%2Ftinajung1_tor%2Dhealth%2Dand%2Dsanitation%2Dneeds%2Dassessment%2Dactivity%2D7059567001211473920%2DOgAv&amp;rut=36123e96fa3f12d358c1038e4ac015375362a02546e84bcec9d4771d79910b98",
-    "snippet": "Hello! IOM Papua New Guinea is looking for a consultant to conduct health and sanitation needs assessment at points of entry. #health #bordermanagement",
+    "profile_url": "//duckduckgo.com/l/?uddg=https%3A%2F%2Fwww.reddit.com%2Fr%2Fsoftware%2Fcomments%2Fiejy35%2Fwhat_are_some_good_websites_to_find_software%2F&amp;rut=11aad09d45e66d6c4101c48dce36d9eab3db3e082892c51e74b70b67c92c912f",
+    "snippet": "Free  alternative to   Software  X Open source  alternative to   Software  Y Or just find some new cool  software  trending",
     "intent_signals": [
-      "looking for"
+      "alternative to"
     ],
     "competitor_complaint": false,
-    "product_id": "prod_0692ccc145",
-    "lead_magnet_id": "prod_b6da1e5ea0",
+    "product_id": "prod_5b08ea9b17",
+    "lead_magnet_id": "prod_d5bfbfe218",
     "warmth_score": 49,
     "intent_reasons": [
-      "Buying intent: looking for"
+      "Buying intent: alternative to"
     ],
-    "connection_note": "Hi Public web author, saw your post about Hello! IOM Papua New Guinea is looking for a consultant to conduct health and sanitation needs asses. Thought it was a useful perspective and would be glad to connect.",
-    "post_accept_dm": "Thanks for connecting. I saw your post about Hello! IOM Papua New Guinea is looking for a consultant to conduct health and sanitation n. I have a short resource on 10-Minute Warm Intent Checklist that may be useful: https://example.com/warm-intent-checklist. Would that help?",
-    "casual_peer_dm": "Your point about Hello! IOM Papua New Guinea is looking for a consultant to conduct health and sa resonated. What have you tried so far?",
+    "connection_note": "Hi there, I saw your post about Free alternative to Software X Open source alternative to Software Y Or. That topic caught my eye. Glad to connect.",
+    "post_accept_dm": "Thanks for connecting. Your post about Free alternative to Software X Open source alternative to Software Y Or stood out. I have a short resource, 10-Minute Warm Intent Checklist, that may help: https://example.com/warm-intent-checklist. Would that be useful?",
+    "casual_peer_dm": "Your point about Free alternative to Software X Open source alternative to Software Y Or resonated. What have you tried so far?",
     "followup_dm": "Quick bump in case this got buried. Would the resource be useful, or is this not a priority right now?",
     "status": "New",
     "batch_slot": "Morning",
@@ -1048,61 +957,61 @@
     "contacted_at": null,
     "next_followup_at": null,
     "icp_id": "default",
-    "created_at": "2026-12-29T18:30:34.553958"
+    "created_at": "2027-01-01T23:19:59.897402"
   },
   {
-    "id": "lead_99195431394e5f8e",
-    "name": "Public web author",
+    "id": "lead_100680ad546ce6a5",
+    "name": "Alex",
     "handle": "",
-    "headline": "ARNALDO ROQUE posted on LinkedIn",
+    "headline": "",
     "platform": "Web",
-    "profile_url": "//duckduckgo.com/l/?uddg=https%3A%2F%2Fhk.linkedin.com%2Fposts%2Farnaldoroque_hiring%2Ddxctechnology%2Djobsinpuertorico%2Dactivity%2D7072697775737430016%2DP63c&amp;rut=58df5c6070a9cdf05ae7fdb2f2f0130ca10305b7e41f788975846241f5afcdae",
-    "snippet": "ARNALDO ROQUE posted on LinkedIn We are hiring in Puerto Rico! This is a full-time, REMOTE position. We are looking for a Senior Consultant Project (MES). Check out the link below to get more information or message me today! Please feel free to also share the job and send over referrals! #hiring #dxctechnology #jobsinpuertorico #remoteopportunities",
+    "profile_url": "https://example.com",
+    "snippet": "looking for manual prospect research",
     "intent_signals": [
       "looking for",
-      "hiring"
+      "manual prospect research"
     ],
     "competitor_complaint": false,
-    "product_id": "prod_0692ccc145",
-    "lead_magnet_id": "prod_b6da1e5ea0",
-    "warmth_score": 65,
+    "product_id": null,
+    "lead_magnet_id": null,
+    "warmth_score": 57,
     "intent_reasons": [
-      "Buying intent: looking for, hiring"
+      "Buying intent: looking for",
+      "Pain point: manual prospect research"
     ],
-    "connection_note": "Hi Public web author, saw your post about ARNALDO ROQUE posted on LinkedIn We are hiring in Puerto Rico! This is a full-time, REMOTE position. Thought it was a useful perspective and would be glad to connect.",
-    "post_accept_dm": "Thanks for connecting. I saw your post about ARNALDO ROQUE posted on LinkedIn We are hiring in Puerto Rico! This is a full-time, REMOTE. I have a short resource on 10-Minute Warm Intent Checklist that may be useful: https://example.com/warm-intent-checklist. Would that help?",
-    "casual_peer_dm": "Your point about ARNALDO ROQUE posted on LinkedIn We are hiring in Puerto Rico! This is a full-ti resonated. What have you tried so far?",
+    "connection_note": "Hi Alex, saw your post about looking for manual prospect research. Thought it was a useful perspective and would be glad to connect.",
+    "post_accept_dm": "Thanks for connecting. I saw your post about looking for manual prospect research. Happy to compare notes if useful. Would that help?",
+    "casual_peer_dm": "Your point about looking for manual prospect research resonated. What have you tried so far?",
     "followup_dm": "Quick bump in case this got buried. Would the resource be useful, or is this not a priority right now?",
-    "status": "New",
-    "batch_slot": "Evening",
-    "connected_at": null,
-    "contacted_at": null,
-    "next_followup_at": null,
-    "icp_id": "default",
-    "created_at": "2026-12-29T18:30:34.529809"
+    "status": "DM Sent",
+    "batch_slot": "Morning",
+    "connected_at": "2026-12-29T18:27:45.932606",
+    "contacted_at": "2026-12-29T18:27:45.971672",
+    "next_followup_at": "2027-01-01T18:27:45.971672",
+    "icp_id": "test",
+    "created_at": "2026-12-29T18:27:45.087032"
   },
   {
-    "id": "lead_a824a166936eb566",
+    "id": "lead_821352fd7c01ead9",
     "name": "Public web author",
     "handle": "",
-    "headline": "I&#x27;m always looking for more excellent colleagues to join me at Penrod ...",
+    "headline": "I am looking for an AI consultant to help us strategize on how to ...",
     "platform": "Web",
-    "profile_url": "//duckduckgo.com/l/?uddg=https%3A%2F%2Ffl.linkedin.com%2Fposts%2Fkeegan%2Dtague_senior%2Dsalesforce%2Dconsultant%2Dactivity%2D6942610164936052736%2Dsb6f&amp;rut=31640d574a801e1da483d8dc19b582db06c8ac57e517446318a986b6a19c0a7c",
-    "snippet": "I&#x27;m always looking for more excellent colleagues to join me at Penrod while we continue to make our impact on the HLS industry and am currently hiring a Senior Salesforce Consultant for my team! Everyone values teamwork, transparent communication, robust benefits, and intangibles, such as enjoying the time you spend with co-workers, to just name a few. If you don&#x27;t currently have one of those ...",
+    "profile_url": "//duckduckgo.com/l/?uddg=https%3A%2F%2Fwww.linkedin.com%2Fposts%2Fblakebaratz_i%2Dam%2Dlooking%2Dfor%2Dan%2Dai%2Dconsultant%2Dto%2Dhelp%2Dactivity%2D7333147806540480515%2Dezev&amp;rut=d9e27b926786c5d6052ea1430a607bca78a38343a660d8e091a3bebed074bf48",
+    "snippet": "I am looking for an AI consultant to help us strategize on how to utilize this technology to create efficiencies within our business. Direct all inquiries or referrlas my way! Thank you in advance!",
     "intent_signals": [
-      "looking for",
-      "hiring"
+      "looking for"
     ],
     "competitor_complaint": false,
     "product_id": "prod_0692ccc145",
     "lead_magnet_id": "prod_b6da1e5ea0",
-    "warmth_score": 65,
+    "warmth_score": 49,
     "intent_reasons": [
-      "Buying intent: looking for, hiring"
+      "Buying intent: looking for"
     ],
-    "connection_note": "Hi Public web author, saw your post about I&#x27;m always looking for more excellent colleagues to join me at Penrod while we continue to make. Thought it was a useful perspective and would be glad to connect.",
-    "post_accept_dm": "Thanks for connecting. I saw your post about I&#x27;m always looking for more excellent colleagues to join me at Penrod while we contin. I have a short resource on 10-Minute Warm Intent Checklist that may be useful: https://example.com/warm-intent-checklist. Would that help?",
-    "casual_peer_dm": "Your point about I&#x27;m always looking for more excellent colleagues to join me at Penrod while resonated. What have you tried so far?",
+    "connection_note": "Hi Public web author, saw your post about I am looking for an AI consultant to help us strategize on how to utilize this technology to create. Thought it was a useful perspective and would be glad to connect.",
+    "post_accept_dm": "Thanks for connecting. I saw your post about I am looking for an AI consultant to help us strategize on how to utilize this technology . I have a short resource on 10-Minute Warm Intent Checklist that may be useful: https://example.com/warm-intent-checklist. Would that help?",
+    "casual_peer_dm": "Your point about I am looking for an AI consultant to help us strategize on how to utilize this t resonated. What have you tried so far?",
     "followup_dm": "Quick bump in case this got buried. Would the resource be useful, or is this not a priority right now?",
     "status": "New",
     "batch_slot": "Afternoon",
@@ -1110,127 +1019,7 @@
     "contacted_at": null,
     "next_followup_at": null,
     "icp_id": "default",
-    "created_at": "2026-12-29T18:30:34.497305"
-  },
-  {
-    "id": "lead_cb3a9ac7a47cc151",
-    "name": "Public web author",
-    "handle": "",
-    "headline": "Erika Rankin posted on LinkedIn",
-    "platform": "Web",
-    "profile_url": "//duckduckgo.com/l/?uddg=https%3A%2F%2Fuz.linkedin.com%2Fposts%2Ferikarankin_we%2Dare%2Dcurrently%2Dlooking%2Dfor%2Da%2Dprincipal%2Dactivity%2D7003645857291984896%2DkIxy&amp;rut=7a67e88aeb61bda0ee11376bb62e4e36e6e18b4ed4d98f6076dd5270665bb239",
-    "snippet": "Erika Rankin posted on LinkedIn We are currently looking for a Principal Consultant to join our Sustainability team. Want to know more please click the link below 👇",
-    "intent_signals": [
-      "looking for"
-    ],
-    "competitor_complaint": false,
-    "product_id": "prod_0692ccc145",
-    "lead_magnet_id": "prod_b6da1e5ea0",
-    "warmth_score": 49,
-    "intent_reasons": [
-      "Buying intent: looking for"
-    ],
-    "connection_note": "Hi Public web author, saw your post about Erika Rankin posted on LinkedIn We are currently looking for a Principal Consultant to join our Sust. Thought it was a useful perspective and would be glad to connect.",
-    "post_accept_dm": "Thanks for connecting. I saw your post about Erika Rankin posted on LinkedIn We are currently looking for a Principal Consultant to joi. I have a short resource on 10-Minute Warm Intent Checklist that may be useful: https://example.com/warm-intent-checklist. Would that help?",
-    "casual_peer_dm": "Your point about Erika Rankin posted on LinkedIn We are currently looking for a Principal Consult resonated. What have you tried so far?",
-    "followup_dm": "Quick bump in case this got buried. Would the resource be useful, or is this not a priority right now?",
-    "status": "New",
-    "batch_slot": "Morning",
-    "connected_at": null,
-    "contacted_at": null,
-    "next_followup_at": null,
-    "icp_id": "default",
-    "created_at": "2026-12-29T18:30:34.433118"
-  },
-  {
-    "id": "lead_6874c789574992e9",
-    "name": "Public web author",
-    "handle": "",
-    "headline": "We are looking for an experienced business management consultant to ...",
-    "platform": "Web",
-    "profile_url": "//duckduckgo.com/l/?uddg=https%3A%2F%2Fuk.linkedin.com%2Fposts%2Fsam%2Dkelly%2D6a8a7b28_we%2Dare%2Dlooking%2Dfor%2Dan%2Dexperienced%2Dbusiness%2Dactivity%2D6846326256930226176%2DTJBJ&amp;rut=32712531c4da6564b779417448a568bebd87f89373ef116f93492549627b6935",
-    "snippet": "We are looking for an experienced business management consultant to join the team. Please get in touch if you are interested, and share with anyone you think might be interested!",
-    "intent_signals": [
-      "looking for"
-    ],
-    "competitor_complaint": false,
-    "product_id": "prod_0692ccc145",
-    "lead_magnet_id": "prod_b6da1e5ea0",
-    "warmth_score": 49,
-    "intent_reasons": [
-      "Buying intent: looking for"
-    ],
-    "connection_note": "Hi Public web author, saw your post about We are looking for an experienced business management consultant to join the team. Please get in tou. Thought it was a useful perspective and would be glad to connect.",
-    "post_accept_dm": "Thanks for connecting. I saw your post about We are looking for an experienced business management consultant to join the team. Please . I have a short resource on 10-Minute Warm Intent Checklist that may be useful: https://example.com/warm-intent-checklist. Would that help?",
-    "casual_peer_dm": "Your point about We are looking for an experienced business management consultant to join the tea resonated. What have you tried so far?",
-    "followup_dm": "Quick bump in case this got buried. Would the resource be useful, or is this not a priority right now?",
-    "status": "New",
-    "batch_slot": "Evening",
-    "connected_at": null,
-    "contacted_at": null,
-    "next_followup_at": null,
-    "icp_id": "default",
-    "created_at": "2026-12-29T18:30:34.356165"
-  },
-  {
-    "id": "lead_6a08ba70999a5bb3",
-    "name": "Public web author",
-    "handle": "",
-    "headline": "Castlefirth are looking for a Principal Consultant. If you ... - LinkedIn",
-    "platform": "Web",
-    "profile_url": "//duckduckgo.com/l/?uddg=https%3A%2F%2Fes.linkedin.com%2Fposts%2Fdarren%2Dclyde%2Dmsc%2Dbsc%2Dcerted_castlefirth%2Dare%2Dlooking%2Dfor%2Da%2Dprincipal%2Dconsultant%2Dactivity%2D7021904554149445632%2DGXAC&amp;rut=415a3d954ce40a8d06e22de85e476bf53b8b1f0de049c88db81de1a8027bf212",
-    "snippet": "Castlefirth are looking for a Principal Consultant. If you are looking for a fantastic, and growing, company to work for check out the job description below.",
-    "intent_signals": [
-      "looking for"
-    ],
-    "competitor_complaint": false,
-    "product_id": "prod_0692ccc145",
-    "lead_magnet_id": "prod_b6da1e5ea0",
-    "warmth_score": 49,
-    "intent_reasons": [
-      "Buying intent: looking for"
-    ],
-    "connection_note": "Hi Public web author, saw your post about Castlefirth are looking for a Principal Consultant. If you are looking for a fantastic, and growing. Thought it was a useful perspective and would be glad to connect.",
-    "post_accept_dm": "Thanks for connecting. I saw your post about Castlefirth are looking for a Principal Consultant. If you are looking for a fantastic, an. I have a short resource on 10-Minute Warm Intent Checklist that may be useful: https://example.com/warm-intent-checklist. Would that help?",
-    "casual_peer_dm": "Your point about Castlefirth are looking for a Principal Consultant. If you are looking for a fan resonated. What have you tried so far?",
-    "followup_dm": "Quick bump in case this got buried. Would the resource be useful, or is this not a priority right now?",
-    "status": "New",
-    "batch_slot": "Afternoon",
-    "connected_at": null,
-    "contacted_at": null,
-    "next_followup_at": null,
-    "icp_id": "default",
-    "created_at": "2026-12-29T18:30:34.307557"
-  },
-  {
-    "id": "lead_8f49b197f6308fbd",
-    "name": "Public web author",
-    "handle": "",
-    "headline": "We&#x27;re looking for a Technical Services Consultant at Sprout! This ...",
-    "platform": "Web",
-    "profile_url": "//duckduckgo.com/l/?uddg=https%3A%2F%2Frh.linkedin.com%2Fposts%2Fjackiequintanabaum_were%2Dlooking%2Dfor%2Da%2Dtechnical%2Dservices%2Dconsultant%2Dactivity%2D6990352041416024065%2Dfo_a&amp;rut=dccfaee73122aa916d5385ab3c9a0dc82fc95208b2baeee31d24842da6b0ab33",
-    "snippet": "We&#x27;re looking for a Technical Services Consultant at Sprout! This person will be a key player on our Professional Services team, helping our key customers achieve their strategic goals with our software. You would also be working with a very talented team of consultants, along with incredible leaders invested in your growth.",
-    "intent_signals": [
-      "looking for"
-    ],
-    "competitor_complaint": false,
-    "product_id": "prod_0692ccc145",
-    "lead_magnet_id": "prod_b6da1e5ea0",
-    "warmth_score": 49,
-    "intent_reasons": [
-      "Buying intent: looking for"
-    ],
-    "connection_note": "Hi Public web author, saw your post about We&#x27;re looking for a Technical Services Consultant at Sprout! This person will be a key player o. Thought it was a useful perspective and would be glad to connect.",
-    "post_accept_dm": "Thanks for connecting. I saw your post about We&#x27;re looking for a Technical Services Consultant at Sprout! This person will be a ke. I have a short resource on 10-Minute Warm Intent Checklist that may be useful: https://example.com/warm-intent-checklist. Would that help?",
-    "casual_peer_dm": "Your point about We&#x27;re looking for a Technical Services Consultant at Sprout! This person wi resonated. What have you tried so far?",
-    "followup_dm": "Quick bump in case this got buried. Would the resource be useful, or is this not a priority right now?",
-    "status": "New",
-    "batch_slot": "Morning",
-    "connected_at": null,
-    "contacted_at": null,
-    "next_followup_at": null,
-    "icp_id": "default",
-    "created_at": "2026-12-29T18:30:34.267050"
+    "created_at": "2026-12-29T18:30:34.144852"
   },
   {
     "id": "lead_2b5885aaf74312c0",
@@ -1264,13 +1053,13 @@
     "created_at": "2026-12-29T18:30:34.213812"
   },
   {
-    "id": "lead_821352fd7c01ead9",
+    "id": "lead_8f49b197f6308fbd",
     "name": "Public web author",
     "handle": "",
-    "headline": "I am looking for an AI consultant to help us strategize on how to ...",
+    "headline": "We&#x27;re looking for a Technical Services Consultant at Sprout! This ...",
     "platform": "Web",
-    "profile_url": "//duckduckgo.com/l/?uddg=https%3A%2F%2Fwww.linkedin.com%2Fposts%2Fblakebaratz_i%2Dam%2Dlooking%2Dfor%2Dan%2Dai%2Dconsultant%2Dto%2Dhelp%2Dactivity%2D7333147806540480515%2Dezev&amp;rut=d9e27b926786c5d6052ea1430a607bca78a38343a660d8e091a3bebed074bf48",
-    "snippet": "I am looking for an AI consultant to help us strategize on how to utilize this technology to create efficiencies within our business. Direct all inquiries or referrlas my way! Thank you in advance!",
+    "profile_url": "//duckduckgo.com/l/?uddg=https%3A%2F%2Frh.linkedin.com%2Fposts%2Fjackiequintanabaum_were%2Dlooking%2Dfor%2Da%2Dtechnical%2Dservices%2Dconsultant%2Dactivity%2D6990352041416024065%2Dfo_a&amp;rut=dccfaee73122aa916d5385ab3c9a0dc82fc95208b2baeee31d24842da6b0ab33",
+    "snippet": "We&#x27;re looking for a Technical Services Consultant at Sprout! This person will be a key player on our Professional Services team, helping our key customers achieve their strategic goals with our software. You would also be working with a very talented team of consultants, along with incredible leaders invested in your growth.",
     "intent_signals": [
       "looking for"
     ],
@@ -1281,9 +1070,39 @@
     "intent_reasons": [
       "Buying intent: looking for"
     ],
-    "connection_note": "Hi Public web author, saw your post about I am looking for an AI consultant to help us strategize on how to utilize this technology to create. Thought it was a useful perspective and would be glad to connect.",
-    "post_accept_dm": "Thanks for connecting. I saw your post about I am looking for an AI consultant to help us strategize on how to utilize this technology . I have a short resource on 10-Minute Warm Intent Checklist that may be useful: https://example.com/warm-intent-checklist. Would that help?",
-    "casual_peer_dm": "Your point about I am looking for an AI consultant to help us strategize on how to utilize this t resonated. What have you tried so far?",
+    "connection_note": "Hi Public web author, saw your post about We&#x27;re looking for a Technical Services Consultant at Sprout! This person will be a key player o. Thought it was a useful perspective and would be glad to connect.",
+    "post_accept_dm": "Thanks for connecting. I saw your post about We&#x27;re looking for a Technical Services Consultant at Sprout! This person will be a ke. I have a short resource on 10-Minute Warm Intent Checklist that may be useful: https://example.com/warm-intent-checklist. Would that help?",
+    "casual_peer_dm": "Your point about We&#x27;re looking for a Technical Services Consultant at Sprout! This person wi resonated. What have you tried so far?",
+    "followup_dm": "Quick bump in case this got buried. Would the resource be useful, or is this not a priority right now?",
+    "status": "New",
+    "batch_slot": "Morning",
+    "connected_at": null,
+    "contacted_at": null,
+    "next_followup_at": null,
+    "icp_id": "default",
+    "created_at": "2026-12-29T18:30:34.267050"
+  },
+  {
+    "id": "lead_6a08ba70999a5bb3",
+    "name": "Public web author",
+    "handle": "",
+    "headline": "Castlefirth are looking for a Principal Consultant. If you ... - LinkedIn",
+    "platform": "Web",
+    "profile_url": "//duckduckgo.com/l/?uddg=https%3A%2F%2Fes.linkedin.com%2Fposts%2Fdarren%2Dclyde%2Dmsc%2Dbsc%2Dcerted_castlefirth%2Dare%2Dlooking%2Dfor%2Da%2Dprincipal%2Dconsultant%2Dactivity%2D7021904554149445632%2DGXAC&amp;rut=415a3d954ce40a8d06e22de85e476bf53b8b1f0de049c88db81de1a8027bf212",
+    "snippet": "Castlefirth are looking for a Principal Consultant. If you are looking for a fantastic, and growing, company to work for check out the job description below.",
+    "intent_signals": [
+      "looking for"
+    ],
+    "competitor_complaint": false,
+    "product_id": "prod_0692ccc145",
+    "lead_magnet_id": "prod_b6da1e5ea0",
+    "warmth_score": 49,
+    "intent_reasons": [
+      "Buying intent: looking for"
+    ],
+    "connection_note": "Hi Public web author, saw your post about Castlefirth are looking for a Principal Consultant. If you are looking for a fantastic, and growing. Thought it was a useful perspective and would be glad to connect.",
+    "post_accept_dm": "Thanks for connecting. I saw your post about Castlefirth are looking for a Principal Consultant. If you are looking for a fantastic, an. I have a short resource on 10-Minute Warm Intent Checklist that may be useful: https://example.com/warm-intent-checklist. Would that help?",
+    "casual_peer_dm": "Your point about Castlefirth are looking for a Principal Consultant. If you are looking for a fan resonated. What have you tried so far?",
     "followup_dm": "Quick bump in case this got buried. Would the resource be useful, or is this not a priority right now?",
     "status": "New",
     "batch_slot": "Afternoon",
@@ -1291,38 +1110,699 @@
     "contacted_at": null,
     "next_followup_at": null,
     "icp_id": "default",
-    "created_at": "2026-12-29T18:30:34.144852"
+    "created_at": "2026-12-29T18:30:34.307557"
   },
   {
-    "id": "lead_100680ad546ce6a5",
-    "name": "Alex",
+    "id": "lead_6874c789574992e9",
+    "name": "Public web author",
     "handle": "",
-    "headline": "",
+    "headline": "We are looking for an experienced business management consultant to ...",
     "platform": "Web",
-    "profile_url": "https://example.com",
-    "snippet": "looking for manual prospect research",
+    "profile_url": "//duckduckgo.com/l/?uddg=https%3A%2F%2Fuk.linkedin.com%2Fposts%2Fsam%2Dkelly%2D6a8a7b28_we%2Dare%2Dlooking%2Dfor%2Dan%2Dexperienced%2Dbusiness%2Dactivity%2D6846326256930226176%2DTJBJ&amp;rut=32712531c4da6564b779417448a568bebd87f89373ef116f93492549627b6935",
+    "snippet": "We are looking for an experienced business management consultant to join the team. Please get in touch if you are interested, and share with anyone you think might be interested!",
+    "intent_signals": [
+      "looking for"
+    ],
+    "competitor_complaint": false,
+    "product_id": "prod_0692ccc145",
+    "lead_magnet_id": "prod_b6da1e5ea0",
+    "warmth_score": 49,
+    "intent_reasons": [
+      "Buying intent: looking for"
+    ],
+    "connection_note": "Hi Public web author, saw your post about We are looking for an experienced business management consultant to join the team. Please get in tou. Thought it was a useful perspective and would be glad to connect.",
+    "post_accept_dm": "Thanks for connecting. I saw your post about We are looking for an experienced business management consultant to join the team. Please . I have a short resource on 10-Minute Warm Intent Checklist that may be useful: https://example.com/warm-intent-checklist. Would that help?",
+    "casual_peer_dm": "Your point about We are looking for an experienced business management consultant to join the tea resonated. What have you tried so far?",
+    "followup_dm": "Quick bump in case this got buried. Would the resource be useful, or is this not a priority right now?",
+    "status": "New",
+    "batch_slot": "Evening",
+    "connected_at": null,
+    "contacted_at": null,
+    "next_followup_at": null,
+    "icp_id": "default",
+    "created_at": "2026-12-29T18:30:34.356165"
+  },
+  {
+    "id": "lead_cb3a9ac7a47cc151",
+    "name": "Public web author",
+    "handle": "",
+    "headline": "Erika Rankin posted on LinkedIn",
+    "platform": "Web",
+    "profile_url": "//duckduckgo.com/l/?uddg=https%3A%2F%2Fuz.linkedin.com%2Fposts%2Ferikarankin_we%2Dare%2Dcurrently%2Dlooking%2Dfor%2Da%2Dprincipal%2Dactivity%2D7003645857291984896%2DkIxy&amp;rut=7a67e88aeb61bda0ee11376bb62e4e36e6e18b4ed4d98f6076dd5270665bb239",
+    "snippet": "Erika Rankin posted on LinkedIn We are currently looking for a Principal Consultant to join our Sustainability team. Want to know more please click the link below 👇",
+    "intent_signals": [
+      "looking for"
+    ],
+    "competitor_complaint": false,
+    "product_id": "prod_0692ccc145",
+    "lead_magnet_id": "prod_b6da1e5ea0",
+    "warmth_score": 49,
+    "intent_reasons": [
+      "Buying intent: looking for"
+    ],
+    "connection_note": "Hi Public web author, saw your post about Erika Rankin posted on LinkedIn We are currently looking for a Principal Consultant to join our Sust. Thought it was a useful perspective and would be glad to connect.",
+    "post_accept_dm": "Thanks for connecting. I saw your post about Erika Rankin posted on LinkedIn We are currently looking for a Principal Consultant to joi. I have a short resource on 10-Minute Warm Intent Checklist that may be useful: https://example.com/warm-intent-checklist. Would that help?",
+    "casual_peer_dm": "Your point about Erika Rankin posted on LinkedIn We are currently looking for a Principal Consult resonated. What have you tried so far?",
+    "followup_dm": "Quick bump in case this got buried. Would the resource be useful, or is this not a priority right now?",
+    "status": "New",
+    "batch_slot": "Morning",
+    "connected_at": null,
+    "contacted_at": null,
+    "next_followup_at": null,
+    "icp_id": "default",
+    "created_at": "2026-12-29T18:30:34.433118"
+  },
+  {
+    "id": "lead_a824a166936eb566",
+    "name": "Public web author",
+    "handle": "",
+    "headline": "I&#x27;m always looking for more excellent colleagues to join me at Penrod ...",
+    "platform": "Web",
+    "profile_url": "//duckduckgo.com/l/?uddg=https%3A%2F%2Ffl.linkedin.com%2Fposts%2Fkeegan%2Dtague_senior%2Dsalesforce%2Dconsultant%2Dactivity%2D6942610164936052736%2Dsb6f&amp;rut=31640d574a801e1da483d8dc19b582db06c8ac57e517446318a986b6a19c0a7c",
+    "snippet": "I&#x27;m always looking for more excellent colleagues to join me at Penrod while we continue to make our impact on the HLS industry and am currently hiring a Senior Salesforce Consultant for my team! Everyone values teamwork, transparent communication, robust benefits, and intangibles, such as enjoying the time you spend with co-workers, to just name a few. If you don&#x27;t currently have one of those ...",
     "intent_signals": [
       "looking for",
+      "hiring"
+    ],
+    "competitor_complaint": false,
+    "product_id": "prod_0692ccc145",
+    "lead_magnet_id": "prod_b6da1e5ea0",
+    "warmth_score": 65,
+    "intent_reasons": [
+      "Buying intent: looking for, hiring"
+    ],
+    "connection_note": "Hi Public web author, saw your post about I&#x27;m always looking for more excellent colleagues to join me at Penrod while we continue to make. Thought it was a useful perspective and would be glad to connect.",
+    "post_accept_dm": "Thanks for connecting. I saw your post about I&#x27;m always looking for more excellent colleagues to join me at Penrod while we contin. I have a short resource on 10-Minute Warm Intent Checklist that may be useful: https://example.com/warm-intent-checklist. Would that help?",
+    "casual_peer_dm": "Your point about I&#x27;m always looking for more excellent colleagues to join me at Penrod while resonated. What have you tried so far?",
+    "followup_dm": "Quick bump in case this got buried. Would the resource be useful, or is this not a priority right now?",
+    "status": "New",
+    "batch_slot": "Afternoon",
+    "connected_at": null,
+    "contacted_at": null,
+    "next_followup_at": null,
+    "icp_id": "default",
+    "created_at": "2026-12-29T18:30:34.497305"
+  },
+  {
+    "id": "lead_99195431394e5f8e",
+    "name": "Public web author",
+    "handle": "",
+    "headline": "ARNALDO ROQUE posted on LinkedIn",
+    "platform": "Web",
+    "profile_url": "//duckduckgo.com/l/?uddg=https%3A%2F%2Fhk.linkedin.com%2Fposts%2Farnaldoroque_hiring%2Ddxctechnology%2Djobsinpuertorico%2Dactivity%2D7072697775737430016%2DP63c&amp;rut=58df5c6070a9cdf05ae7fdb2f2f0130ca10305b7e41f788975846241f5afcdae",
+    "snippet": "ARNALDO ROQUE posted on LinkedIn We are hiring in Puerto Rico! This is a full-time, REMOTE position. We are looking for a Senior Consultant Project (MES). Check out the link below to get more information or message me today! Please feel free to also share the job and send over referrals! #hiring #dxctechnology #jobsinpuertorico #remoteopportunities",
+    "intent_signals": [
+      "looking for",
+      "hiring"
+    ],
+    "competitor_complaint": false,
+    "product_id": "prod_0692ccc145",
+    "lead_magnet_id": "prod_b6da1e5ea0",
+    "warmth_score": 65,
+    "intent_reasons": [
+      "Buying intent: looking for, hiring"
+    ],
+    "connection_note": "Hi Public web author, saw your post about ARNALDO ROQUE posted on LinkedIn We are hiring in Puerto Rico! This is a full-time, REMOTE position. Thought it was a useful perspective and would be glad to connect.",
+    "post_accept_dm": "Thanks for connecting. I saw your post about ARNALDO ROQUE posted on LinkedIn We are hiring in Puerto Rico! This is a full-time, REMOTE. I have a short resource on 10-Minute Warm Intent Checklist that may be useful: https://example.com/warm-intent-checklist. Would that help?",
+    "casual_peer_dm": "Your point about ARNALDO ROQUE posted on LinkedIn We are hiring in Puerto Rico! This is a full-ti resonated. What have you tried so far?",
+    "followup_dm": "Quick bump in case this got buried. Would the resource be useful, or is this not a priority right now?",
+    "status": "New",
+    "batch_slot": "Evening",
+    "connected_at": null,
+    "contacted_at": null,
+    "next_followup_at": null,
+    "icp_id": "default",
+    "created_at": "2026-12-29T18:30:34.529809"
+  },
+  {
+    "id": "lead_6ffacf666bdee88a",
+    "name": "Public web author",
+    "handle": "",
+    "headline": "ToR Health and Sanitation Needs Assessment Consultant | Tina Jung",
+    "platform": "Web",
+    "profile_url": "//duckduckgo.com/l/?uddg=https%3A%2F%2Flr.linkedin.com%2Fposts%2Ftinajung1_tor%2Dhealth%2Dand%2Dsanitation%2Dneeds%2Dassessment%2Dactivity%2D7059567001211473920%2DOgAv&amp;rut=36123e96fa3f12d358c1038e4ac015375362a02546e84bcec9d4771d79910b98",
+    "snippet": "Hello! IOM Papua New Guinea is looking for a consultant to conduct health and sanitation needs assessment at points of entry. #health #bordermanagement",
+    "intent_signals": [
+      "looking for"
+    ],
+    "competitor_complaint": false,
+    "product_id": "prod_0692ccc145",
+    "lead_magnet_id": "prod_b6da1e5ea0",
+    "warmth_score": 49,
+    "intent_reasons": [
+      "Buying intent: looking for"
+    ],
+    "connection_note": "Hi Public web author, saw your post about Hello! IOM Papua New Guinea is looking for a consultant to conduct health and sanitation needs asses. Thought it was a useful perspective and would be glad to connect.",
+    "post_accept_dm": "Thanks for connecting. I saw your post about Hello! IOM Papua New Guinea is looking for a consultant to conduct health and sanitation n. I have a short resource on 10-Minute Warm Intent Checklist that may be useful: https://example.com/warm-intent-checklist. Would that help?",
+    "casual_peer_dm": "Your point about Hello! IOM Papua New Guinea is looking for a consultant to conduct health and sa resonated. What have you tried so far?",
+    "followup_dm": "Quick bump in case this got buried. Would the resource be useful, or is this not a priority right now?",
+    "status": "New",
+    "batch_slot": "Morning",
+    "connected_at": null,
+    "contacted_at": null,
+    "next_followup_at": null,
+    "icp_id": "default",
+    "created_at": "2026-12-29T18:30:34.553958"
+  },
+  {
+    "id": "lead_9aafb23248840270",
+    "name": "Public web author",
+    "handle": "",
+    "headline": "#recruitment #water #agriculture #environment | Sarah Jones",
+    "platform": "Web",
+    "profile_url": "//duckduckgo.com/l/?uddg=https%3A%2F%2Fes.linkedin.com%2Fposts%2Fsarah%2Djones%2D796624109_recruitment%2Dwater%2Dagriculture%2Dactivity%2D7048462856761085954%2DAl3L&amp;rut=a689624e076d7f8983b9c04971cddc1092031b5cc664057d8c2c16882a4a3a5b",
+    "snippet": "We&#x27;re looking for an experienced consultant (based in the Ballarat, Bendigo or Geelong regions) to grow our Victorian business. Know anyone? #recruitment #water #agriculture #environment",
+    "intent_signals": [
+      "looking for"
+    ],
+    "competitor_complaint": false,
+    "product_id": "prod_0692ccc145",
+    "lead_magnet_id": "prod_b6da1e5ea0",
+    "warmth_score": 49,
+    "intent_reasons": [
+      "Buying intent: looking for"
+    ],
+    "connection_note": "Hi Public web author, saw your post about We&#x27;re looking for an experienced consultant (based in the Ballarat, Bendigo or Geelong regions). Thought it was a useful perspective and would be glad to connect.",
+    "post_accept_dm": "Thanks for connecting. I saw your post about We&#x27;re looking for an experienced consultant (based in the Ballarat, Bendigo or Geelon. I have a short resource on 10-Minute Warm Intent Checklist that may be useful: https://example.com/warm-intent-checklist. Would that help?",
+    "casual_peer_dm": "Your point about We&#x27;re looking for an experienced consultant (based in the Ballarat, Bendigo resonated. What have you tried so far?",
+    "followup_dm": "Quick bump in case this got buried. Would the resource be useful, or is this not a priority right now?",
+    "status": "New",
+    "batch_slot": "Afternoon",
+    "connected_at": null,
+    "contacted_at": null,
+    "next_followup_at": null,
+    "icp_id": "default",
+    "created_at": "2026-12-29T18:30:34.616919"
+  },
+  {
+    "id": "lead_d023722a2abb0a98",
+    "name": "Public web author",
+    "handle": "",
+    "headline": "A curated list of mostly free and open source alternatives to ... - Reddit",
+    "platform": "Web",
+    "profile_url": "//duckduckgo.com/l/?uddg=https%3A%2F%2Fwww.reddit.com%2Fr%2Fopensource%2Fcomments%2Fgxac4h%2Fa_curated_list_of_mostly_free_and_open_source%2F&amp;rut=d63ebcf1e1139c0f1fcaee05365307ba6b06744403a9572315fb747629bf195c",
+    "snippet": "LibreOffice: alternative to Microsoft office and Google Docs - an office suite that even offers some features that proprietary software doesn&#x27;t, such as pdf document editing and a program specifically designed to write complex math equations.",
+    "intent_signals": [
+      "alternative to"
+    ],
+    "competitor_complaint": false,
+    "product_id": "prod_0692ccc145",
+    "lead_magnet_id": "prod_b6da1e5ea0",
+    "warmth_score": 49,
+    "intent_reasons": [
+      "Buying intent: alternative to"
+    ],
+    "connection_note": "Hi Public web author, saw your post about LibreOffice: alternative to Microsoft office and Google Docs - an office suite that even offers some. Thought it was a useful perspective and would be glad to connect.",
+    "post_accept_dm": "Thanks for connecting. I saw your post about LibreOffice: alternative to Microsoft office and Google Docs - an office suite that even o. I have a short resource on 10-Minute Warm Intent Checklist that may be useful: https://example.com/warm-intent-checklist. Would that help?",
+    "casual_peer_dm": "Your point about LibreOffice: alternative to Microsoft office and Google Docs - an office suite t resonated. What have you tried so far?",
+    "followup_dm": "Quick bump in case this got buried. Would the resource be useful, or is this not a priority right now?",
+    "status": "New",
+    "batch_slot": "Evening",
+    "connected_at": null,
+    "contacted_at": null,
+    "next_followup_at": null,
+    "icp_id": "default",
+    "created_at": "2026-12-29T18:30:34.653813"
+  },
+  {
+    "id": "lead_ce41ed1c8a7f6df3",
+    "name": "Public web author",
+    "handle": "",
+    "headline": "A curated list of free and open source alternatives to proprietary ...",
+    "platform": "Web",
+    "profile_url": "//duckduckgo.com/l/?uddg=https%3A%2F%2Fwww.reddit.com%2Fr%2Fprivacy%2Fcomments%2Fgxzoll%2Fa_curated_list_of_free_and_open_source%2F&amp;rut=c528e62c1bdbe78ba37806989dfecc9d1be8199f270b0590b2d266b25f38deb5",
+    "snippet": "Miscellaneous services Nextcloud Alternative to Google Drive/Dropbox — Nextcloud is a suite of client-server software for creating and using file hosting services. Nextcloud is free and open-source, which means that anyone is allowed to install and operate it on their own private server devices.",
+    "intent_signals": [
+      "alternative to"
+    ],
+    "competitor_complaint": false,
+    "product_id": "prod_0692ccc145",
+    "lead_magnet_id": "prod_b6da1e5ea0",
+    "warmth_score": 49,
+    "intent_reasons": [
+      "Buying intent: alternative to"
+    ],
+    "connection_note": "Hi Public web author, saw your post about Miscellaneous services Nextcloud Alternative to Google Drive/Dropbox — Nextcloud is a suite of clien. Thought it was a useful perspective and would be glad to connect.",
+    "post_accept_dm": "Thanks for connecting. I saw your post about Miscellaneous services Nextcloud Alternative to Google Drive/Dropbox — Nextcloud is a suit. I have a short resource on 10-Minute Warm Intent Checklist that may be useful: https://example.com/warm-intent-checklist. Would that help?",
+    "casual_peer_dm": "Your point about Miscellaneous services Nextcloud Alternative to Google Drive/Dropbox — Nextcloud resonated. What have you tried so far?",
+    "followup_dm": "Quick bump in case this got buried. Would the resource be useful, or is this not a priority right now?",
+    "status": "New",
+    "batch_slot": "Morning",
+    "connected_at": null,
+    "contacted_at": null,
+    "next_followup_at": null,
+    "icp_id": "default",
+    "created_at": "2026-12-29T18:30:34.697421"
+  },
+  {
+    "id": "lead_c010f312b2636df9",
+    "name": "Public web author",
+    "handle": "",
+    "headline": "What are some good websites to find software? (Preferably open ... - Reddit",
+    "platform": "Web",
+    "profile_url": "//duckduckgo.com/l/?uddg=https%3A%2F%2Fwww.reddit.com%2Fr%2Fsoftware%2Fcomments%2Fiejy35%2Fwhat_are_some_good_websites_to_find_software%2F&amp;rut=13b21c14fdc0761ea0427942ce98f1ce0bd6ad06507b0df7932a1f60c96abd65",
+    "snippet": "Free alternative to Software X Open source alternative to Software Y Or just find some new cool software trending",
+    "intent_signals": [
+      "alternative to"
+    ],
+    "competitor_complaint": false,
+    "product_id": "prod_0692ccc145",
+    "lead_magnet_id": "prod_b6da1e5ea0",
+    "warmth_score": 49,
+    "intent_reasons": [
+      "Buying intent: alternative to"
+    ],
+    "connection_note": "Hi Public web author, saw your post about Free alternative to Software X Open source alternative to Software Y Or just find some new cool soft. Thought it was a useful perspective and would be glad to connect.",
+    "post_accept_dm": "Thanks for connecting. I saw your post about Free alternative to Software X Open source alternative to Software Y Or just find some new. I have a short resource on 10-Minute Warm Intent Checklist that may be useful: https://example.com/warm-intent-checklist. Would that help?",
+    "casual_peer_dm": "Your point about Free alternative to Software X Open source alternative to Software Y Or just fin resonated. What have you tried so far?",
+    "followup_dm": "Quick bump in case this got buried. Would the resource be useful, or is this not a priority right now?",
+    "status": "New",
+    "batch_slot": "Afternoon",
+    "connected_at": null,
+    "contacted_at": null,
+    "next_followup_at": null,
+    "icp_id": "default",
+    "created_at": "2026-12-29T18:30:34.720624"
+  },
+  {
+    "id": "lead_62f9836c6d9fb6f3",
+    "name": "Public web author",
+    "handle": "",
+    "headline": "Free alternatives to paid software : r/coolguides - Reddit",
+    "platform": "Web",
+    "profile_url": "//duckduckgo.com/l/?uddg=https%3A%2F%2Fwww.reddit.com%2Fr%2Fcoolguides%2Fcomments%2Fpoc9mi%2Ffree_alternatives_to_paid_software%2F&amp;rut=d0dfb244afbad38c1c8ffd80bbe1c3674a319ce1c8b5fff806415f5e35c33cb0",
+    "snippet": "Krita is a great alternative to Photoshop if you&#x27;re using it for digital art/drawing.",
+    "intent_signals": [
+      "alternative to"
+    ],
+    "competitor_complaint": false,
+    "product_id": "prod_0692ccc145",
+    "lead_magnet_id": "prod_b6da1e5ea0",
+    "warmth_score": 49,
+    "intent_reasons": [
+      "Buying intent: alternative to"
+    ],
+    "connection_note": "Hi Public web author, saw your post about Krita is a great alternative to Photoshop if you&#x27;re using it for digital art/drawing. Thought it was a useful perspective and would be glad to connect.",
+    "post_accept_dm": "Thanks for connecting. I saw your post about Krita is a great alternative to Photoshop if you&#x27;re using it for digital art/drawing. I have a short resource on 10-Minute Warm Intent Checklist that may be useful: https://example.com/warm-intent-checklist. Would that help?",
+    "casual_peer_dm": "Your point about Krita is a great alternative to Photoshop if you&#x27;re using it for digital ar resonated. What have you tried so far?",
+    "followup_dm": "Quick bump in case this got buried. Would the resource be useful, or is this not a priority right now?",
+    "status": "New",
+    "batch_slot": "Evening",
+    "connected_at": null,
+    "contacted_at": null,
+    "next_followup_at": null,
+    "icp_id": "default",
+    "created_at": "2026-12-29T18:30:34.745124"
+  },
+  {
+    "id": "lead_2b59b5f28c7d70af",
+    "name": "Public web author",
+    "handle": "",
+    "headline": "What software should I use as an alternative to Microsoft OneNote?",
+    "platform": "Web",
+    "profile_url": "//duckduckgo.com/l/?uddg=https%3A%2F%2Fwww.reddit.com%2Fr%2Fsoftware%2Fcomments%2F18c94k8%2Fwhat_software_should_i_use_as_an_alternative_to%2F&amp;rut=966707e43131fc97106621a3775272ae97c9c1cb061a4119441572ea2edb4bcf",
+    "snippet": "I currently use OneNote because it&#x27;s the only program I can use on my work computer that can sync what I write down to my other devices. So, if I write down a reminder on OneNote on my work computer, when I get home from work, I&#x27;ll see that same note on my personal home computer as well. OneNote can also sync the notes I write down on my phone. (I have an Android phone, a Windows work computer ...",
+    "intent_signals": [
+      "alternative to"
+    ],
+    "competitor_complaint": false,
+    "product_id": "prod_0692ccc145",
+    "lead_magnet_id": null,
+    "warmth_score": 49,
+    "intent_reasons": [
+      "Buying intent: alternative to"
+    ],
+    "connection_note": "Hi Public web author, saw your post about I currently use OneNote because it&#x27;s the only program I can use on my work computer that can sy. Thought it was a useful perspective and would be glad to connect.",
+    "post_accept_dm": "Thanks for connecting. I saw your post about I currently use OneNote because it&#x27;s the only program I can use on my work computer t. I have a short resource on IntentScout AI Warm Intent Engine that may be useful: https://example.com/intentscout. Would that help?",
+    "casual_peer_dm": "Your point about I currently use OneNote because it&#x27;s the only program I can use on my work resonated. What have you tried so far?",
+    "followup_dm": "Quick bump in case this got buried. Would the resource be useful, or is this not a priority right now?",
+    "status": "New",
+    "batch_slot": "Morning",
+    "connected_at": null,
+    "contacted_at": null,
+    "next_followup_at": null,
+    "icp_id": "default",
+    "created_at": "2026-12-29T18:30:34.771448"
+  },
+  {
+    "id": "lead_032d3d2660a682be",
+    "name": "Public web author",
+    "handle": "",
+    "headline": "The Best Completely Free Software Alternatives for Students ... - Reddit",
+    "platform": "Web",
+    "profile_url": "//duckduckgo.com/l/?uddg=https%3A%2F%2Fwww.reddit.com%2Fr%2Fgeek%2Fcomments%2Fbd1pxa%2Fthe_best_completely_free_software_alternatives%2F&amp;rut=80f6f17e6e810c6794b925a84e55037d9e6d75afc3cfca823600886398cdd386",
+    "snippet": "I would argue that the best free alternative to MATLAB for numerical computing is Python.",
+    "intent_signals": [
+      "alternative to"
+    ],
+    "competitor_complaint": false,
+    "product_id": "prod_0692ccc145",
+    "lead_magnet_id": "prod_b6da1e5ea0",
+    "warmth_score": 49,
+    "intent_reasons": [
+      "Buying intent: alternative to"
+    ],
+    "connection_note": "Hi Public web author, saw your post about I would argue that the best free alternative to MATLAB for numerical computing is Python. Thought it was a useful perspective and would be glad to connect.",
+    "post_accept_dm": "Thanks for connecting. I saw your post about I would argue that the best free alternative to MATLAB for numerical computing is Python. I have a short resource on 10-Minute Warm Intent Checklist that may be useful: https://example.com/warm-intent-checklist. Would that help?",
+    "casual_peer_dm": "Your point about I would argue that the best free alternative to MATLAB for numerical computing i resonated. What have you tried so far?",
+    "followup_dm": "Quick bump in case this got buried. Would the resource be useful, or is this not a priority right now?",
+    "status": "New",
+    "batch_slot": "Afternoon",
+    "connected_at": null,
+    "contacted_at": null,
+    "next_followup_at": null,
+    "icp_id": "default",
+    "created_at": "2026-12-29T18:30:34.790082"
+  },
+  {
+    "id": "lead_c4a98a0d52032c9c",
+    "name": "Public web author",
+    "handle": "",
+    "headline": "Free alternative to MS Office : r/software - Reddit",
+    "platform": "Web",
+    "profile_url": "//duckduckgo.com/l/?uddg=https%3A%2F%2Fwww.reddit.com%2Fr%2Fsoftware%2Fcomments%2Fsb0kow%2Ffree_alternative_to_ms_office%2F&amp;rut=d7efb6819c52df72d4275533b06d247f033a6adb0a5ee801f73f65292cd99070",
+    "snippet": "Hey, folks. I wanted to know what is the current best alternative (free) for MS Office. I installed new windows and I don&#x27;t want to spend money on MS Office. I know I can use it for free online but I want to keep something for offline use just in case. The things I use in MS Office are word, excel and powerpoint. Any alternative which is good on these three fronts would be great. Thanks in ...",
+    "intent_signals": [
+      "alternative to"
+    ],
+    "competitor_complaint": false,
+    "product_id": "prod_0692ccc145",
+    "lead_magnet_id": "prod_b6da1e5ea0",
+    "warmth_score": 49,
+    "intent_reasons": [
+      "Buying intent: alternative to"
+    ],
+    "connection_note": "Hi Public web author, saw your post about Hey, folks. I wanted to know what is the current best alternative (free) for MS Office. I installed. Thought it was a useful perspective and would be glad to connect.",
+    "post_accept_dm": "Thanks for connecting. I saw your post about Hey, folks. I wanted to know what is the current best alternative (free) for MS Office. I . I have a short resource on 10-Minute Warm Intent Checklist that may be useful: https://example.com/warm-intent-checklist. Would that help?",
+    "casual_peer_dm": "Your point about Hey, folks. I wanted to know what is the current best alternative (free) for MS resonated. What have you tried so far?",
+    "followup_dm": "Quick bump in case this got buried. Would the resource be useful, or is this not a priority right now?",
+    "status": "New",
+    "batch_slot": "Evening",
+    "connected_at": null,
+    "contacted_at": null,
+    "next_followup_at": null,
+    "icp_id": "default",
+    "created_at": "2026-12-29T18:30:34.822104"
+  },
+  {
+    "id": "lead_b5a12665ecc34b2b",
+    "name": "Public web author",
+    "handle": "",
+    "headline": "Fix SDR Productivity: Eliminate Manual Research - LinkedIn",
+    "platform": "Web",
+    "profile_url": "//duckduckgo.com/l/?uddg=https%3A%2F%2Fwww.linkedin.com%2Fposts%2Fleadgenguys_idea%2Dhow%2Dsdrs%2Dwaste%2Dhours%2Don%2Dmanual%2Dprospect%2Dactivity%2D7519631324350128128%2D9BM9&amp;rut=bc686577a5418d53e24fb38b3038dafddef121ad16f907e57130c9b75ebc7b83",
+    "snippet": "Idea: How SDRs waste hours on manual prospect research and how sales leaders can restore outreach focus. *** If your SDRs spend 3 hours a day digging through LinkedIn and guessing email addresses ...",
+    "intent_signals": [
       "manual prospect research"
     ],
     "competitor_complaint": false,
-    "product_id": null,
-    "lead_magnet_id": null,
-    "warmth_score": 57,
+    "product_id": "prod_0692ccc145",
+    "lead_magnet_id": "prod_b6da1e5ea0",
+    "warmth_score": 33,
     "intent_reasons": [
-      "Buying intent: looking for",
       "Pain point: manual prospect research"
     ],
-    "connection_note": "Hi Alex, saw your post about looking for manual prospect research. Thought it was a useful perspective and would be glad to connect.",
-    "post_accept_dm": "Thanks for connecting. I saw your post about looking for manual prospect research. Happy to compare notes if useful. Would that help?",
-    "casual_peer_dm": "Your point about looking for manual prospect research resonated. What have you tried so far?",
+    "connection_note": "Hi Public web author, saw your post about Idea: How SDRs waste hours on manual prospect research and how sales leaders can restore outreach fo. Thought it was a useful perspective and would be glad to connect.",
+    "post_accept_dm": "Thanks for connecting. I saw your post about Idea: How SDRs waste hours on manual prospect research and how sales leaders can restore o. I have a short resource on 10-Minute Warm Intent Checklist that may be useful: https://example.com/warm-intent-checklist. Would that help?",
+    "casual_peer_dm": "Your point about Idea: How SDRs waste hours on manual prospect research and how sales leaders can resonated. What have you tried so far?",
     "followup_dm": "Quick bump in case this got buried. Would the resource be useful, or is this not a priority right now?",
-    "status": "DM Sent",
+    "status": "New",
     "batch_slot": "Morning",
-    "connected_at": "2026-12-29T18:27:45.932606",
-    "contacted_at": "2026-12-29T18:27:45.971672",
-    "next_followup_at": "2027-01-01T18:27:45.971672",
-    "icp_id": "test",
-    "created_at": "2026-12-29T18:27:45.087032"
+    "connected_at": null,
+    "contacted_at": null,
+    "next_followup_at": null,
+    "icp_id": "default",
+    "created_at": "2026-12-29T18:30:34.844766"
+  },
+  {
+    "id": "lead_72993a300dd542bd",
+    "name": "Public web author",
+    "handle": "",
+    "headline": "SDRs waste 60% of time on manual prospect research - LinkedIn",
+    "platform": "Web",
+    "profile_url": "//duckduckgo.com/l/?uddg=https%3A%2F%2Fwww.linkedin.com%2Fposts%2Fleadgenguys_b2bsales%2Dsalesprospecting%2Dleadgeneration%2Dactivity%2D7536784563281330176%2DohEj&amp;rut=deecf2a77b48e2f8a226b2ba064ab4ec66f3a74d1456fc9c4aee29a31e8a411b",
+    "snippet": "Why SDRs spend 60% of their time on manual prospect research instead of closing deals. *** If your SDRs spend three hours a day looking up email addresses, you don&#x27;t have a sales team. You have a ...",
+    "intent_signals": [
+      "manual prospect research"
+    ],
+    "competitor_complaint": false,
+    "product_id": "prod_0692ccc145",
+    "lead_magnet_id": "prod_b6da1e5ea0",
+    "warmth_score": 33,
+    "intent_reasons": [
+      "Pain point: manual prospect research"
+    ],
+    "connection_note": "Hi Public web author, saw your post about Why SDRs spend 60% of their time on manual prospect research instead of closing deals. *** If your S. Thought it was a useful perspective and would be glad to connect.",
+    "post_accept_dm": "Thanks for connecting. I saw your post about Why SDRs spend 60% of their time on manual prospect research instead of closing deals. ***. I have a short resource on 10-Minute Warm Intent Checklist that may be useful: https://example.com/warm-intent-checklist. Would that help?",
+    "casual_peer_dm": "Your point about Why SDRs spend 60% of their time on manual prospect research instead of closing resonated. What have you tried so far?",
+    "followup_dm": "Quick bump in case this got buried. Would the resource be useful, or is this not a priority right now?",
+    "status": "New",
+    "batch_slot": "Afternoon",
+    "connected_at": null,
+    "contacted_at": null,
+    "next_followup_at": null,
+    "icp_id": "default",
+    "created_at": "2026-12-29T18:30:34.875984"
+  },
+  {
+    "id": "lead_6ed843d5b4e06342",
+    "name": "Public web author",
+    "handle": "",
+    "headline": "R.I.P. manual prospect research. So I built a Claude ... - LinkedIn",
+    "platform": "Web",
+    "profile_url": "//duckduckgo.com/l/?uddg=https%3A%2F%2Fwww.linkedin.com%2Fposts%2Ftaylor%2Dfogg%2D0a1598443_rip%2Dmanual%2Dprospect%2Dresearch%2Dso%2Di%2Dbuilt%2Dactivity%2D7530557422982299648%2D2fpy&amp;rut=80db40abc11a172aaaaedeb6a211144e8072978c1a7602e0bf34025b8697e5d0",
+    "snippet": "R.I.P. manual prospect research. So I built a Claude Prospect Research System that does it for you. Free access 👇 36 Claude skills in 6 stages, from &quot;who should we target?&quot; to &quot;what do we say ...",
+    "intent_signals": [
+      "manual prospect research"
+    ],
+    "competitor_complaint": false,
+    "product_id": "prod_0692ccc145",
+    "lead_magnet_id": "prod_b6da1e5ea0",
+    "warmth_score": 33,
+    "intent_reasons": [
+      "Pain point: manual prospect research"
+    ],
+    "connection_note": "Hi Public web author, saw your post about R.I.P. manual prospect research. So I built a Claude Prospect Research System that does it for you. Thought it was a useful perspective and would be glad to connect.",
+    "post_accept_dm": "Thanks for connecting. I saw your post about R.I.P. manual prospect research. So I built a Claude Prospect Research System that does it. I have a short resource on 10-Minute Warm Intent Checklist that may be useful: https://example.com/warm-intent-checklist. Would that help?",
+    "casual_peer_dm": "Your point about R.I.P. manual prospect research. So I built a Claude Prospect Research System th resonated. What have you tried so far?",
+    "followup_dm": "Quick bump in case this got buried. Would the resource be useful, or is this not a priority right now?",
+    "status": "New",
+    "batch_slot": "Evening",
+    "connected_at": null,
+    "contacted_at": null,
+    "next_followup_at": null,
+    "icp_id": "default",
+    "created_at": "2026-12-29T18:30:34.904845"
+  },
+  {
+    "id": "lead_3b48a7ffbc9102c2",
+    "name": "Public web author",
+    "handle": "",
+    "headline": "Shift from Manual to AI-Powered Prospect Research",
+    "platform": "Web",
+    "profile_url": "//duckduckgo.com/l/?uddg=https%3A%2F%2Fwww.linkedin.com%2Fposts%2Fexpert%2Dpress_stop%2Dwasting%2Dhours%2Don%2Dprospect%2Dresearch%2Dactivity%2D7510606542803550208%2DeD_J&amp;rut=87808cae2edea244e7126a445634d2211ade57ad57ae29dcd7185dbe762ffcba",
+    "snippet": "Manual prospect research can steal hours from the conversations that actually create opportunities. Research is necessary for good outreach. But when every prospect requires hours of manual ...",
+    "intent_signals": [
+      "manual prospect research"
+    ],
+    "competitor_complaint": false,
+    "product_id": "prod_0692ccc145",
+    "lead_magnet_id": "prod_b6da1e5ea0",
+    "warmth_score": 33,
+    "intent_reasons": [
+      "Pain point: manual prospect research"
+    ],
+    "connection_note": "Hi Public web author, saw your post about Manual prospect research can steal hours from the conversations that actually create opportunities. Thought it was a useful perspective and would be glad to connect.",
+    "post_accept_dm": "Thanks for connecting. I saw your post about Manual prospect research can steal hours from the conversations that actually create oppor. I have a short resource on 10-Minute Warm Intent Checklist that may be useful: https://example.com/warm-intent-checklist. Would that help?",
+    "casual_peer_dm": "Your point about Manual prospect research can steal hours from the conversations that actually cr resonated. What have you tried so far?",
+    "followup_dm": "Quick bump in case this got buried. Would the resource be useful, or is this not a priority right now?",
+    "status": "New",
+    "batch_slot": "Morning",
+    "connected_at": null,
+    "contacted_at": null,
+    "next_followup_at": null,
+    "icp_id": "default",
+    "created_at": "2026-12-29T18:30:34.945114"
+  },
+  {
+    "id": "lead_f3a515f85bf36413",
+    "name": "Public web author",
+    "handle": "",
+    "headline": "SDRs waste hours on manual prospect research - LinkedIn",
+    "platform": "Web",
+    "profile_url": "//duckduckgo.com/l/?uddg=https%3A%2F%2Fwww.linkedin.com%2Fposts%2Fleadgenguys_b2bsales%2Dsalesprospecting%2Dleadgeneration%2Dactivity%2D7511417239728943104%2DgT%2Ds&amp;rut=1bd6e3fbe78c6746d56ef9110b4aae018f4ac3a25d5547da8dcee553d2940748",
+    "snippet": "Why SDRs waste hours on manual prospect research instead of selling, and how to fix it. *** Most SDRs aren&#x27;t struggling because they lack sales skill.",
+    "intent_signals": [
+      "manual prospect research"
+    ],
+    "competitor_complaint": false,
+    "product_id": "prod_0692ccc145",
+    "lead_magnet_id": "prod_b6da1e5ea0",
+    "warmth_score": 33,
+    "intent_reasons": [
+      "Pain point: manual prospect research"
+    ],
+    "connection_note": "Hi Public web author, saw your post about Why SDRs waste hours on manual prospect research instead of selling, and how to fix it. *** Most SDR. Thought it was a useful perspective and would be glad to connect.",
+    "post_accept_dm": "Thanks for connecting. I saw your post about Why SDRs waste hours on manual prospect research instead of selling, and how to fix it. **. I have a short resource on 10-Minute Warm Intent Checklist that may be useful: https://example.com/warm-intent-checklist. Would that help?",
+    "casual_peer_dm": "Your point about Why SDRs waste hours on manual prospect research instead of selling, and how to resonated. What have you tried so far?",
+    "followup_dm": "Quick bump in case this got buried. Would the resource be useful, or is this not a priority right now?",
+    "status": "New",
+    "batch_slot": "Afternoon",
+    "connected_at": null,
+    "contacted_at": null,
+    "next_followup_at": null,
+    "icp_id": "default",
+    "created_at": "2026-12-29T18:30:34.977770"
+  },
+  {
+    "id": "lead_9bf380a7f9a456e5",
+    "name": "Public web author",
+    "handle": "",
+    "headline": "Manual Prospect Research Drains SDR Time, Clean Data Fixes ... - LinkedIn",
+    "platform": "Web",
+    "profile_url": "//duckduckgo.com/l/?uddg=https%3A%2F%2Fwww.linkedin.com%2Fposts%2Fleadgenguys_how%2Dmanual%2Dprospect%2Dresearch%2Ddrains%2Dsdr%2Dselling%2Dactivity%2D7514558223664873472%2DMS0H&amp;rut=5811cdc50ef30517000c85bf4fff170a3f3f6b0fcf6cd7b9cb65b5443c4ece2f",
+    "snippet": "How manual prospect research drains SDR selling time and how clean data fixes outbound pipeline. *** Your SDRs didn&#x27;t join your team to spend 15 hours a week cross-referencing LinkedIn profiles ...",
+    "intent_signals": [
+      "manual prospect research",
+      "pipeline"
+    ],
+    "competitor_complaint": false,
+    "product_id": "prod_0692ccc145",
+    "lead_magnet_id": "prod_b6da1e5ea0",
+    "warmth_score": 41,
+    "intent_reasons": [
+      "Pain point: manual prospect research, pipeline"
+    ],
+    "connection_note": "Hi Public web author, saw your post about How manual prospect research drains SDR selling time and how clean data fixes outbound pipeline. ***. Thought it was a useful perspective and would be glad to connect.",
+    "post_accept_dm": "Thanks for connecting. I saw your post about How manual prospect research drains SDR selling time and how clean data fixes outbound pip. I have a short resource on 10-Minute Warm Intent Checklist that may be useful: https://example.com/warm-intent-checklist. Would that help?",
+    "casual_peer_dm": "Your point about How manual prospect research drains SDR selling time and how clean data fixes ou resonated. What have you tried so far?",
+    "followup_dm": "Quick bump in case this got buried. Would the resource be useful, or is this not a priority right now?",
+    "status": "New",
+    "batch_slot": "Evening",
+    "connected_at": null,
+    "contacted_at": null,
+    "next_followup_at": null,
+    "icp_id": "default",
+    "created_at": "2026-12-29T18:30:35.005963"
+  },
+  {
+    "id": "lead_1f0f8f675d93775b",
+    "name": "Public web author",
+    "handle": "",
+    "headline": "Manual prospect research is dead… here&#x27;s what&#x27;s ... - LinkedIn",
+    "platform": "Web",
+    "profile_url": "//duckduckgo.com/l/?uddg=https%3A%2F%2Fwww.linkedin.com%2Fposts%2Faamirbajwa_manual%2Dprospect%2Dresearch%2Dis%2Ddead%2Dheres%2Dactivity%2D7357039973000241152%2D3zZn&amp;rut=7b800acfbd81a3a9e356c4c8195e7d91adb314f2b0827c19e23db2174b21556c",
+    "snippet": "Manual prospect research is dead… here&#x27;s what&#x27;s replacing it. I watched an SDR at a $2B company spend nearly an hour researching one prospect. He had 10 browser tabs open...",
+    "intent_signals": [
+      "manual prospect research"
+    ],
+    "competitor_complaint": false,
+    "product_id": "prod_0692ccc145",
+    "lead_magnet_id": "prod_b6da1e5ea0",
+    "warmth_score": 33,
+    "intent_reasons": [
+      "Pain point: manual prospect research"
+    ],
+    "connection_note": "Hi Public web author, saw your post about Manual prospect research is dead… here&#x27;s what&#x27;s replacing it. I watched an SDR at a $2B co. Thought it was a useful perspective and would be glad to connect.",
+    "post_accept_dm": "Thanks for connecting. I saw your post about Manual prospect research is dead… here&#x27;s what&#x27;s replacing it. I watched an SDR a. I have a short resource on 10-Minute Warm Intent Checklist that may be useful: https://example.com/warm-intent-checklist. Would that help?",
+    "casual_peer_dm": "Your point about Manual prospect research is dead… here&#x27;s what&#x27;s replacing it. I watche resonated. What have you tried so far?",
+    "followup_dm": "Quick bump in case this got buried. Would the resource be useful, or is this not a priority right now?",
+    "status": "New",
+    "batch_slot": "Morning",
+    "connected_at": null,
+    "contacted_at": null,
+    "next_followup_at": null,
+    "icp_id": "default",
+    "created_at": "2026-12-29T18:30:35.034291"
+  },
+  {
+    "id": "lead_dac29bacbc8881e0",
+    "name": "Public web author",
+    "handle": "",
+    "headline": "SDRs Waste Half Their Day on Manual Prospect Research",
+    "platform": "Web",
+    "profile_url": "//duckduckgo.com/l/?uddg=https%3A%2F%2Fwww.linkedin.com%2Fposts%2Fleadgenguys_b2bsales%2Dsalesprospecting%2Dleadgeneration%2Dactivity%2D7503444885161549824%2Dn7AV&amp;rut=e10a654fc1783a791da97e574c2cbd79792f7a74e15588e91259cc6af3b118e5",
+    "snippet": "Why SDRs waste half their day on manual prospect research instead of closing deals. Your SDRs aren&#x27;t failing at outbound sales. They&#x27;re failing at finding the right people to reach out to. When ...",
+    "intent_signals": [
+      "manual prospect research"
+    ],
+    "competitor_complaint": false,
+    "product_id": "prod_0692ccc145",
+    "lead_magnet_id": "prod_b6da1e5ea0",
+    "warmth_score": 33,
+    "intent_reasons": [
+      "Pain point: manual prospect research"
+    ],
+    "connection_note": "Hi Public web author, saw your post about Why SDRs waste half their day on manual prospect research instead of closing deals. Your SDRs aren&#. Thought it was a useful perspective and would be glad to connect.",
+    "post_accept_dm": "Thanks for connecting. I saw your post about Why SDRs waste half their day on manual prospect research instead of closing deals. Your S. I have a short resource on 10-Minute Warm Intent Checklist that may be useful: https://example.com/warm-intent-checklist. Would that help?",
+    "casual_peer_dm": "Your point about Why SDRs waste half their day on manual prospect research instead of closing dea resonated. What have you tried so far?",
+    "followup_dm": "Quick bump in case this got buried. Would the resource be useful, or is this not a priority right now?",
+    "status": "New",
+    "batch_slot": "Afternoon",
+    "connected_at": null,
+    "contacted_at": null,
+    "next_followup_at": null,
+    "icp_id": "default",
+    "created_at": "2026-12-29T18:30:35.060613"
+  },
+  {
+    "id": "lead_84576e2b101e235a",
+    "name": "Public web author",
+    "handle": "",
+    "headline": "Manual vs AI Prospect Research: What&#x27;s Your Team&#x27;s Approach?",
+    "platform": "Web",
+    "profile_url": "//duckduckgo.com/l/?uddg=https%3A%2F%2Fwww.linkedin.com%2Fposts%2Fkhurram%2Dkhurshid%2D1a5b11196_aiprospecting%2Dsalesops%2Db2bsales%2Dactivity%2D7485241512318889984%2D%2DIoy&amp;rut=35748e96e605a4cf0d8b9a79425e7be24803629ad0caca82e8a8448a2a4862d7",
+    "snippet": "1. Manual prospect research for every account 2. AI prospecting for first-pass research, then human review 3. Fully templated research with only light customization 4.",
+    "intent_signals": [
+      "manual prospect research"
+    ],
+    "competitor_complaint": false,
+    "product_id": "prod_0692ccc145",
+    "lead_magnet_id": "prod_b6da1e5ea0",
+    "warmth_score": 33,
+    "intent_reasons": [
+      "Pain point: manual prospect research"
+    ],
+    "connection_note": "Hi Public web author, saw your post about 1. Manual prospect research for every account 2. AI prospecting for first-pass research, then human. Thought it was a useful perspective and would be glad to connect.",
+    "post_accept_dm": "Thanks for connecting. I saw your post about 1. Manual prospect research for every account 2. AI prospecting for first-pass research, t. I have a short resource on 10-Minute Warm Intent Checklist that may be useful: https://example.com/warm-intent-checklist. Would that help?",
+    "casual_peer_dm": "Your point about 1. Manual prospect research for every account 2. AI prospecting for first-pass r resonated. What have you tried so far?",
+    "followup_dm": "Quick bump in case this got buried. Would the resource be useful, or is this not a priority right now?",
+    "status": "New",
+    "batch_slot": "Evening",
+    "connected_at": null,
+    "contacted_at": null,
+    "next_followup_at": null,
+    "icp_id": "default",
+    "created_at": "2026-12-29T18:30:35.081001"
+  },
+  {
+    "id": "lead_a011ccff71a2b9e8",
+    "name": "Public web author",
+    "handle": "",
+    "headline": "I built an enrichment workflow that turned hours of manual prospect ...",
+    "platform": "Web",
+    "profile_url": "//duckduckgo.com/l/?uddg=https%3A%2F%2Fwww.linkedin.com%2Fposts%2Fswapnilem08_i%2Dbuilt%2Dan%2Denrichment%2Dworkflow%2Dthat%2Dturned%2Dactivity%2D7495934065938923520%2DXOPZ&amp;rut=07b84f0c96f784e76f58193f0fb92b06131e178f807bf4f9de53688449840a2e",
+    "snippet": "I built an enrichment workflow that turned hours of manual prospect research into a repeatable system. Find Companies → Company Info → Founder → First Name → LinkedIn → Work Email → ...",
+    "intent_signals": [
+      "manual prospect research"
+    ],
+    "competitor_complaint": false,
+    "product_id": "prod_0692ccc145",
+    "lead_magnet_id": "prod_b6da1e5ea0",
+    "warmth_score": 33,
+    "intent_reasons": [
+      "Pain point: manual prospect research"
+    ],
+    "connection_note": "Hi Public web author, saw your post about I built an enrichment workflow that turned hours of manual prospect research into a repeatable syste. Thought it was a useful perspective and would be glad to connect.",
+    "post_accept_dm": "Thanks for connecting. I saw your post about I built an enrichment workflow that turned hours of manual prospect research into a repeat. I have a short resource on 10-Minute Warm Intent Checklist that may be useful: https://example.com/warm-intent-checklist. Would that help?",
+    "casual_peer_dm": "Your point about I built an enrichment workflow that turned hours of manual prospect research int resonated. What have you tried so far?",
+    "followup_dm": "Quick bump in case this got buried. Would the resource be useful, or is this not a priority right now?",
+    "status": "New",
+    "batch_slot": "Morning",
+    "connected_at": null,
+    "contacted_at": null,
+    "next_followup_at": null,
+    "icp_id": "default",
+    "created_at": "2026-12-29T18:30:35.098765"
   }
 ]
